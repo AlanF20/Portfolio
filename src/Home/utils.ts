@@ -24,10 +24,6 @@ export function formatPercent(value: number): string {
   return `${value.toFixed(1)}%`
 }
 
-export function formatPower(value: number): string {
-  return `${value} dBm`
-}
-
 export type ParamTone = 'good' | 'warn' | 'danger' | 'info'
 
 export const TONE_STYLES: Record<ParamTone, string> = {

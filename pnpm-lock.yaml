@@ -14,9 +14,6 @@ importers:
       gsap:
         specifier: 3.15.0
         version: 3.15.0
-      gsap-skills:
-        specifier: github:greensock/gsap-skills
-        version: https://codeload.github.com/greensock/gsap-skills/tar.gz/aed9cfd3277740755f6bfc1155c7aa645403b760
       lucide-react:
         specifier: 1.28.0
         version: 1.28.0(react@19.2.8)
@@ -606,10 +603,6 @@ packages:
 
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
-
-  gsap-skills@https://codeload.github.com/greensock/gsap-skills/tar.gz/aed9cfd3277740755f6bfc1155c7aa645403b760:
-    resolution: {tarball: https://codeload.github.com/greensock/gsap-skills/tar.gz/aed9cfd3277740755f6bfc1155c7aa645403b760}
-    version: 0.0.0
 
   gsap@3.15.0:
     resolution: {integrity: sha512-dMW4CWBTUK1AEEDeZc1g4xpPGIrSf9fJF960qbTZmN/QwZIWY5wgliS6JWl9/25fpTGJrMRtSjGtOmPnfjZB+A==}
@@ -1350,8 +1343,6 @@ snapshots:
   gensync@1.0.0-beta.2: {}
 
   graceful-fs@4.2.11: {}
-
-  gsap-skills@https://codeload.github.com/greensock/gsap-skills/tar.gz/aed9cfd3277740755f6bfc1155c7aa645403b760: {}
 
   gsap@3.15.0: {}
 
