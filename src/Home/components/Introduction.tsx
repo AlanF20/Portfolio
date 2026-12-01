@@ -3,7 +3,7 @@ export function Introduction() {
     <div className="flex flex-col items-start gap-7">
       <p className="inline-flex items-center gap-2 rounded-full border border-edge bg-panel px-3.5 py-1.5 font-mono text-xs text-accent">
         <span className="h-2 w-2 rounded-full bg-mint animate-blink" aria-hidden="true" />
-        Full Stack Developer · Frontend Lead
+        Full Stack Developer · DevOps Engineer
       </p>
 
       <div>
@@ -12,10 +12,11 @@ export function Introduction() {
           <br />
           Flores
         </h1>
-        <p className="mt-4 max-w-xl text-base leading-relaxed text-slate-400 sm:text-lg">
-          Ingeniero de Sistemas con más de 4 años construyendo aplicaciones web
-          escalables y de alto rendimiento. Actualmente lidero arquitecturas UI/UX
-          accesibles, pipelines de telemetría y flujos CI/CD en{' '}
+        <p className="mt-4 max-w-xl text-pretty text-base leading-relaxed text-slate-400 sm:text-lg">
+          Ingeniero de Sistemas con más de 4 años construyendo aplicaciones web de punta a
+          punta, desde la base de datos y las APIs REST hasta frontends offline-first, con un
+          fuerte enfoque en DevOps: CI/CD, servidores Linux y despliegues en la nube (AWS,
+          Docker, Nginx, PM2). Actualmente soy Full Stack Developer &amp; DevOps Engineer en{' '}
           <span className="text-slate-200">Terameg Networks</span>.
         </p>
       </div>

@@ -1,10 +1,12 @@
 import {
   siClaudecode,
+  siCloudflare,
   siDocker,
   siGit,
   siGithubactions,
   siGooglegemini,
   siGsap,
+  siJest,
   siNestjs,
   siNewrelic,
   siNextdotjs,
@@ -15,23 +17,28 @@ import {
   siPm2,
   siPostgresql,
   siPrisma,
+  siPwa,
   siReact,
   siReactquery,
   siShadcnui,
   siSplunk,
   siTailwindcss,
+  siTanstack,
   siTypescript,
   siUbuntu,
+  siVitest,
 } from 'simple-icons'
 import type { SimpleIcon } from 'simple-icons'
 
 const ICONS: Record<string, SimpleIcon> = {
   claudecode: siClaudecode,
+  cloudflare: siCloudflare,
   docker: siDocker,
   git: siGit,
   githubactions: siGithubactions,
   googlegemini: siGooglegemini,
   gsap: siGsap,
+  jest: siJest,
   nestjs: siNestjs,
   newrelic: siNewrelic,
   nextdotjs: siNextdotjs,
@@ -42,13 +49,16 @@ const ICONS: Record<string, SimpleIcon> = {
   pm2: siPm2,
   postgresql: siPostgresql,
   prisma: siPrisma,
+  pwa: siPwa,
   react: siReact,
   reactquery: siReactquery,
   shadcnui: siShadcnui,
   splunk: siSplunk,
   tailwindcss: siTailwindcss,
+  tanstack: siTanstack,
   typescript: siTypescript,
   ubuntu: siUbuntu,
+  vitest: siVitest,
 }
 
 interface SkillIconProps {

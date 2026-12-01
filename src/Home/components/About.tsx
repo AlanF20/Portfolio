@@ -9,9 +9,10 @@ export function About() {
           Soy{' '}
           <span className="font-semibold text-slate-100">Ingeniero de Sistemas</span> y{' '}
           <span className="font-semibold text-slate-100">Desarrollador Full Stack</span> con más de
-          4 años de experiencia. Actualmente me desempeño como Frontend Lead, diseñando
-          arquitecturas UI/UX accesibles y liderando la estandarización de procesos de CI/CD en
-          <span className="text-slate-200"> Terameg Networks</span>.
+          4 años de experiencia construyendo aplicaciones web de punta a punta, desde el diseño de
+          base de datos y APIs REST hasta frontends offline-first, con un fuerte enfoque en DevOps.
+          Actualmente me desempeño como Full Stack Developer &amp; DevOps Engineer en{' '}
+          <span className="text-slate-200">Terameg Networks</span>.
         </p>
         <ul className="space-y-3">
           {PROFILE_HIGHLIGHTS.map((item) => (

@@ -19,14 +19,23 @@ export function Experience() {
             </div>
             <p className="mt-0.5 font-mono text-xs text-slate-500">{job.period}</p>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-400">{job.summary}</p>
-            <ul className="mt-4 grid max-w-3xl gap-x-8 gap-y-2 sm:grid-cols-2">
-              {job.highlights.map((highlight) => (
-                <li key={highlight} className="flex items-start gap-2 text-sm text-slate-300">
-                  <ChevronRight className="mt-1 h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />
-                  {highlight}
-                </li>
-              ))}
-            </ul>
+            {job.blocks.map((block, blockIndex) => (
+              <div key={block.name ?? blockIndex} className="mt-6 first:mt-4">
+                {block.name && (
+                  <h4 className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-slate-300">
+                    {block.name}
+                  </h4>
+                )}
+                <ul className="grid max-w-3xl gap-x-8 gap-y-2 sm:grid-cols-2">
+                  {block.highlights.map((highlight) => (
+                    <li key={highlight} className="flex items-start gap-2 text-sm text-slate-300">
+                      <ChevronRight className="mt-1 h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />
+                      {highlight}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </li>
         ))}
       </ol>
