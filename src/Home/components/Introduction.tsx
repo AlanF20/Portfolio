@@ -36,19 +36,19 @@ export function Introduction() {
       </div>
 
       <dl className="grid w-full max-w-xl grid-cols-3 gap-4 border-t border-edge/70 pt-5 font-mono text-center">
-        <div>
+        <div className="flex flex-col">
           <dt className="order-2 mt-1 text-[11px] uppercase tracking-wider text-slate-500">
             Años de exp.
           </dt>
           <dd className="order-1 text-xl font-bold text-accent">4+</dd>
         </div>
-        <div>
+        <div className="flex flex-col">
           <dt className="order-2 mt-1 text-[11px] uppercase tracking-wider text-slate-500">
             Proyectos CI/CD
           </dt>
           <dd className="order-1 text-xl font-bold text-accent">7+</dd>
         </div>
-        <div>
+        <div className="flex flex-col">
           <dt className="order-2 mt-1 text-[11px] uppercase tracking-wider text-slate-500">
             Usuarios / mes
           </dt>
