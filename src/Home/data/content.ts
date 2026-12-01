@@ -215,6 +215,28 @@ export const PROJECTS: ProjectItem[] = [
   },
 ]
 
+export interface EducationItem {
+  degree: string
+  institution: string
+  detail?: string
+  period: string
+}
+
+export const EDUCATION: EducationItem[] = [
+  {
+    degree: 'Ingeniería en Sistemas Computacionales',
+    institution: 'Instituto Tecnológico de Nuevo Laredo',
+    detail: 'Especialidad en Desarrollo de Software',
+    period: '2019 — 2024',
+  },
+  {
+    degree: 'Técnico en Programación',
+    institution: 'Centro de Bachillerato Tecnológico Industrial y de Servicios No. 137',
+    detail: 'Bachillerato técnico',
+    period: '2016 — 2019',
+  },
+]
+
 export const PROFILE_HIGHLIGHTS: string[] = [
   'Más de 4 años construyendo aplicaciones web escalables de punta a punta, desde el diseño de base de datos y APIs REST hasta frontends offline-first.',
   'Fuerte enfoque en DevOps: pipelines de CI/CD, administración de servidores Linux y despliegues en la nube (AWS, Docker, Nginx, PM2).',
