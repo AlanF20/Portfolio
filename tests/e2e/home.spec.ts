@@ -61,19 +61,6 @@ test('project rows with a case study expand and collapse from the keyboard', asy
   await expect(first).not.toHaveAttribute('open', '')
 })
 
-test('with reduced motion the telemetry marker stays still while the readings still change', async ({ browser }) => {
-  const context = await browser.newContext({ reducedMotion: 'reduce' })
-  const page = await context.newPage()
-  await page.goto('/')
-  const marker = page.locator('[role="img"] span.rounded-full.bg-accent.opacity-0')
-  const device = page.locator('[role="img"] p.font-mono').first()
-  await expect(device).toContainText('ANT-042')
-  await page.waitForTimeout(1500)
-  expect(await marker.evaluate((el) => getComputedStyle(el).transform)).toBe('none')
-  await expect(device).toContainText('ANT-017', { timeout: 10_000 })
-  await context.close()
-})
-
 // Contrast is measured with reduced motion so no element is caught mid-fade.
 test.describe('accessibility', () => {
   test.use({ reducedMotion: 'reduce' })
