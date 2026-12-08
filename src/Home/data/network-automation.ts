@@ -69,7 +69,7 @@ export const TRANSFER_FIELDS: readonly { key: string; value: string }[] = [
 ]
 
 /** Browser 2: the custom operations dashboard. */
-export const DASHBOARD_URL = 'noc.ultralink.local/dashboard'
+export const DASHBOARD_URL = 'noc.netops.local/dashboard'
 
 export const DASHBOARD_METRICS: readonly { key: MetricKey; value: string }[] = [
   { key: 'customers', value: '1,248' },

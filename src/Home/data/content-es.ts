@@ -79,7 +79,7 @@ export const contentEs: SiteContent = {
         { source: 'Playwright', status: 'Intercepta /config' },
         { source: 'Playwright', status: 'Datos al dashboard' },
         { source: 'Dashboard', status: 'Cargando clientes' },
-        { source: 'Automatización', status: 'Ultralink Plus' },
+        { source: 'Automatización', status: 'Monitoreo de red' },
       ],
       source: {
         tab: 'airOS',

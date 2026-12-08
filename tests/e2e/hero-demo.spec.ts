@@ -253,7 +253,7 @@ test('switching language and theme halfway through leaves the story where it is'
   const visibleCaptions = await part(page, 'stage-caption').evaluateAll((captions) =>
     captions.filter((caption) => getComputedStyle(caption).visibility !== 'hidden').map((caption) => caption.textContent),
   )
-  expect(visibleCaptions).toEqual(['Automation · Ultralink Plus'])
+  expect(visibleCaptions).toEqual(['Automation · Network monitoring'])
 })
 
 test('the demo rests in a hidden tab and picks up where it stopped', async ({ page }) => {

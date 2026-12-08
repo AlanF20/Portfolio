@@ -79,7 +79,7 @@ export const contentEn: SiteContent = {
         { source: 'Playwright', status: 'Intercepts /config' },
         { source: 'Playwright', status: 'Data to dashboard' },
         { source: 'Dashboard', status: 'Loading customers' },
-        { source: 'Automation', status: 'Ultralink Plus' },
+        { source: 'Automation', status: 'Network monitoring' },
       ],
       source: {
         tab: 'airOS',
