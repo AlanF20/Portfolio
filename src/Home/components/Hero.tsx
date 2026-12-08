@@ -1,27 +1,68 @@
-import { ArrowRight } from 'lucide-react'
+import { IconMail } from '@tabler/icons-react'
 
-import { DataPipelineAnimation } from './DataPipelineAnimation'
-import { Introduction } from './Introduction'
+import { useContent } from '../hooks/useContent'
+import { useLocalTime } from '../hooks/useLocalTime'
+import { useHeroIntro } from '../hooks/useMotion'
+import { BUTTON_PRIMARY_CLASS, BUTTON_SECONDARY_CLASS, CONTAINER_CLASS } from '../utils'
+import { TelemetryPanel } from './TelemetryPanel'
 
 export function Hero() {
+  const { profile, ui, locale } = useContent()
+  const ref = useHeroIntro<HTMLElement>()
+  const localTime = useLocalTime(profile.timeZone, locale)
+
   return (
-    <section id="top" className="relative overflow-hidden pb-16 pt-28 sm:pb-24 sm:pt-20">
-      <div className="pointer-events-none absolute inset-0" aria-hidden="true">
-        <div className="absolute left-1/2 top-0 h-px w-[80%] -translate-x-1/2 bg-gradient-to-r from-transparent via-accent/40 to-transparent" />
-        <div className="absolute -left-40 top-24 h-72 w-72 rounded-full bg-accent/10 blur-3xl" />
-        <div className="absolute -right-20 top-64 h-80 w-80 rounded-full bg-accent-deep/20 blur-3xl" />
+    <section
+      id="inicio"
+      ref={ref}
+      className="flex min-h-[calc(100svh-4rem)] flex-col border-b border-line pt-12 sm:pt-16"
+    >
+      <div className={`${CONTAINER_CLASS} my-auto pb-12 sm:pb-14`}>
+        <div className="grid items-center gap-x-8 gap-y-12 lg:grid-cols-12">
+          <div className="lg:col-span-6 xl:col-span-7">
+            <h1 className="text-[clamp(3.5rem,9.5vw,6rem)] font-semibold leading-[0.92] tracking-[-0.035em] text-ink">
+              {profile.nameLines.map((line) => (
+                <span key={line} className="block overflow-hidden pb-[0.08em]">
+                  <span data-intro="line" className="block">
+                    {line}
+                  </span>
+                </span>
+              ))}
+            </h1>
+            <p data-intro="follow" className="mt-7 text-lg font-semibold text-ink sm:text-xl">
+              {profile.headline}
+            </p>
+            <p data-intro="follow" className="mt-4 max-w-[54ch] text-lg leading-relaxed text-ink-2">
+              {profile.statement}
+            </p>
+            <div data-intro="follow" className="mt-9 flex flex-wrap items-center gap-3 print:hidden">
+              <a href={`mailto:${profile.email}`} className={BUTTON_PRIMARY_CLASS}>
+                <IconMail size={18} stroke={1.75} aria-hidden="true" />
+                {ui.actions.email}
+              </a>
+              <a href="#proyectos" className={BUTTON_SECONDARY_CLASS}>
+                {ui.actions.viewProjects}
+              </a>
+            </div>
+          </div>
+
+          <div data-intro="follow" className="lg:col-span-6 xl:col-span-5 print:hidden">
+            <TelemetryPanel labels={ui.telemetry} description={ui.hero.demoNote} />
+          </div>
+        </div>
       </div>
 
-      <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1fr_1.05fr] lg:gap-10">
-        <Introduction />
-        <div>
-          <DataPipelineAnimation />
-          <p className="mt-10 flex items-center justify-center gap-2 font-mono text-[10px] uppercase tracking-[0.3em] text-slate-600">
-            extract <ArrowRight className="h-3 w-3 text-accent/70" aria-hidden="true" /> process
-            <ArrowRight className="h-3 w-3 text-accent/70" aria-hidden="true" /> store
-            <ArrowRight className="h-3 w-3 text-accent/70" aria-hidden="true" /> display
-          </p>
-        </div>
+      <div data-intro="follow" className="border-t border-line">
+        <ul className={`${CONTAINER_CLASS} grid grid-cols-2 md:grid-cols-3 lg:grid-cols-12 lg:gap-x-8`}>
+          <li className="py-4 pr-6 text-sm text-ink-2 lg:col-span-4">{profile.location}</li>
+          <li className="py-4 text-sm text-ink-2 tabular-nums md:border-l md:border-line md:pl-6 lg:col-span-4">
+            <time>{localTime}</time>
+          </li>
+          <li className="col-span-2 flex items-center gap-2 py-4 text-sm text-ink-2 md:col-span-1 md:border-l md:border-line md:pl-6 lg:col-span-4">
+            <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+            {profile.availability}
+          </li>
+        </ul>
       </div>
     </section>
   )

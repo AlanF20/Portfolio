@@ -1,29 +1,22 @@
-import { GraduationCap } from 'lucide-react'
-
-import { EDUCATION } from '../data/content'
+import { useContent } from '../hooks/useContent'
 import { Section } from './Section'
 
 export function Education() {
+  const { education, ui } = useContent()
+
   return (
-    <Section id="education" eyebrow="education" title="Formación académica">
-      <ol className="grid gap-6 md:grid-cols-2">
-        {EDUCATION.map((item) => (
-          <li
-            key={`${item.institution}-${item.degree}`}
-            className="rounded-2xl border border-edge/70 bg-panel/60 p-6"
-          >
-            <div
-              className="mb-4 inline-flex h-10 w-10 items-center justify-center rounded-xl border border-accent/30 bg-accent/10 text-accent"
-              aria-hidden="true"
-            >
-              <GraduationCap className="h-5 w-5" />
-            </div>
-            <h3 className="text-base font-semibold text-slate-100">{item.degree}</h3>
-            <p className="mt-2 text-sm font-medium text-accent">{item.institution}</p>
-            {item.detail && (
-              <p className="mt-1 text-sm leading-relaxed text-slate-400">{item.detail}</p>
-            )}
-            <p className="mt-3 font-mono text-xs text-slate-500">{item.period}</p>
+    <Section id="formacion" title={ui.sections.education.title}>
+      <ol className="grid border-t border-line lg:grid-cols-2 lg:gap-x-8">
+        {education.map((item) => (
+          <li key={`${item.institution}-${item.degree}`} className="border-b border-line py-6 lg:pr-10">
+            <h3 className="text-lg font-semibold text-ink">{item.degree}</h3>
+            <p className="mt-1 leading-relaxed text-ink-2">
+              {item.institution}
+              {item.detail && ` · ${item.detail}`}
+            </p>
+            <p className="mt-2 text-sm text-ink-2 tabular-nums">
+              {item.start} — {item.end}
+            </p>
           </li>
         ))}
       </ol>

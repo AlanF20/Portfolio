@@ -1,42 +1,52 @@
-import { ArrowUpRight, MapPin } from 'lucide-react'
+import { IconArrowUpRight } from '@tabler/icons-react'
 
-import { CONTACT_EMAIL, LINKEDIN_LABEL, LINKEDIN_URL, LOCATION } from '../data/content'
-import { Section } from './Section'
+import { useContent } from '../hooks/useContent'
+import { CONTAINER_CLASS } from '../utils'
+import { useReveal } from '../hooks/useMotion'
 
 export function Contact() {
+  const { profile, ui } = useContent()
+  const ref = useReveal<HTMLElement>()
+
   return (
-    <Section id="contact" eyebrow="contact" title="¿Construimos algo juntos?">
-      <div className="flex flex-col items-start gap-8 rounded-3xl border border-edge/70 bg-panel/60 p-8 sm:p-12 lg:flex-row lg:items-center lg:justify-between">
-        <div>
-          <h3 className="text-2xl font-bold text-slate-50">Hablemos de tu próximo proyecto</h3>
-          <p className="mt-2 max-w-xl text-sm leading-relaxed text-slate-400">
-            Estoy disponible para proyectos freelance, roles full stack o DevOps. Escríbeme y
-            responderé a la brevedad.
-          </p>
-          <p className="mt-4 flex items-center gap-2 font-mono text-sm text-slate-500">
-            <MapPin className="h-4 w-4 text-accent" aria-hidden="true" />
-            {LOCATION}
-          </p>
-        </div>
-        <div className="flex flex-col items-start gap-3">
-          <a
-            href={`mailto:${CONTACT_EMAIL}`}
-            className="inline-flex items-center gap-2 rounded-lg bg-accent px-6 py-3.5 text-sm font-semibold text-ink shadow-[0_0_32px_rgba(34,211,238,0.35)] transition-transform hover:-translate-y-0.5"
-          >
-            {CONTACT_EMAIL}
-            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-          </a>
-          <a
-            href={LINKEDIN_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-lg border border-edge bg-panel px-6 py-3 text-sm font-semibold text-slate-200 transition-colors hover:border-accent/50 hover:text-accent"
-          >
-            {LINKEDIN_LABEL}
-            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-          </a>
+    <section id="contacto" ref={ref} className="scroll-mt-16 border-b border-line py-24 sm:py-32">
+      <div className={CONTAINER_CLASS}>
+        <div className="grid gap-x-8 gap-y-12 lg:grid-cols-12">
+          <div className="lg:col-span-7">
+            <h2
+              data-reveal="lead"
+              className="text-5xl font-semibold tracking-[-0.035em] text-ink sm:text-6xl"
+            >
+              {ui.sections.contact.title}
+            </h2>
+            <p className="mt-6 max-w-[46ch] text-lg leading-relaxed text-ink-2">
+              {ui.sections.contact.text}
+            </p>
+          </div>
+
+          <address className="flex flex-col items-start gap-5 not-italic lg:col-span-5 lg:justify-end">
+            <a
+              href={`mailto:${profile.email}`}
+              className="text-xl font-semibold text-ink underline decoration-line-strong decoration-1 underline-offset-8 transition-colors duration-200 hover:decoration-accent-ink sm:text-2xl"
+            >
+              {profile.email}
+            </a>
+            <a
+              href={profile.linkedinUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="print-url inline-flex items-center gap-1.5 text-ink-2 transition-colors duration-200 hover:text-ink"
+            >
+              {profile.linkedinLabel}
+              <IconArrowUpRight size={18} stroke={1.75} aria-hidden="true" />
+            </a>
+            <p className="flex items-center gap-2 text-sm text-ink-2">
+              <span aria-hidden="true" className="h-1.5 w-1.5 rounded-full bg-accent" />
+              {profile.availability} · {profile.location}
+            </p>
+          </address>
         </div>
       </div>
-    </Section>
+    </section>
   )
 }

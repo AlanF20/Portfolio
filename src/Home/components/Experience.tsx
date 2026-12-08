@@ -1,43 +1,90 @@
-import { ChevronRight } from 'lucide-react'
-
-import { EXPERIENCE } from '../data/content'
+import type { ExperienceBlock } from '../data/types'
+import { useContent } from '../hooks/useContent'
+import { formatPeriodValue } from '../utils'
 import { Section } from './Section'
 
-export function Experience() {
+function TagList({ tags, className }: { tags: readonly string[]; className?: string }) {
   return (
-    <Section id="experience" eyebrow="experience" title="Experiencia laboral">
-      <ol className="relative space-y-12 border-l border-edge pl-8">
-        {EXPERIENCE.map((job) => (
-          <li key={`${job.company}-${job.period}`} className="relative">
+    <ul className={`flex flex-wrap gap-x-2 gap-y-0.5 text-sm text-ink-2 ${className ?? ''}`}>
+      {tags.map((tag, index) => (
+        <li key={tag}>
+          {tag}
+          {/* The dot is bound to its tag, so a wrapped line never starts with a separator. */}
+          {index < tags.length - 1 && '\u00a0·'}
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+function HighlightBlock({ block }: { block: ExperienceBlock }) {
+  return (
+    <div>
+      {block.name && <h4 className="text-sm font-semibold text-ink">{block.name}</h4>}
+      <ul className={block.name ? 'mt-3 space-y-2.5' : 'space-y-2.5'}>
+        {block.highlights.map((highlight) => (
+          <li key={highlight} className="flex gap-3 leading-relaxed text-ink-2">
             <span
-              className="absolute -left-[37px] top-1.5 h-3 w-3 rounded-full border-2 border-accent bg-ink"
               aria-hidden="true"
+              className="mt-[0.72em] h-1 w-1 shrink-0 rounded-full bg-line-strong"
             />
-            <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-              <h3 className="text-lg font-semibold text-slate-100">{job.role}</h3>
-              <span className="text-sm font-medium text-accent">{job.company}</span>
-            </div>
-            <p className="mt-0.5 font-mono text-xs text-slate-500">{job.period}</p>
-            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate-400">{job.summary}</p>
-            {job.blocks.map((block, blockIndex) => (
-              <div key={block.name ?? blockIndex} className="mt-6 first:mt-4">
-                {block.name && (
-                  <h4 className="mb-2 font-mono text-xs font-semibold uppercase tracking-wider text-slate-300">
-                    {block.name}
-                  </h4>
-                )}
-                <ul className="grid max-w-3xl gap-x-8 gap-y-2 sm:grid-cols-2">
-                  {block.highlights.map((highlight) => (
-                    <li key={highlight} className="flex items-start gap-2 text-sm text-slate-300">
-                      <ChevronRight className="mt-1 h-3.5 w-3.5 shrink-0 text-accent" aria-hidden="true" />
-                      {highlight}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+            {highlight}
           </li>
         ))}
+      </ul>
+    </div>
+  )
+}
+
+export function Experience() {
+  const { experience, locale, ui } = useContent()
+
+  return (
+    <Section id="experiencia" title={ui.sections.experience.title}>
+      <ol className="border-t border-line">
+        {experience.map((job) => {
+          const blocks = job.blocks.filter((block) => block.highlights.length > 0)
+          const [first, ...rest] = blocks
+          const period = `${formatPeriodValue(job.start, locale)} — ${
+            job.end ? formatPeriodValue(job.end, locale) : ui.sections.experience.now
+          }`
+
+          return (
+            <li key={job.id} className="grid gap-x-8 gap-y-5 border-b border-line py-8 lg:grid-cols-12">
+              {/* The stack sits in the rail on wide screens, where there is room for it as a column. */}
+              <div className="lg:col-span-2">
+                <p className="text-sm text-ink-2 tabular-nums">{period}</p>
+                <p className="mt-1 text-base font-semibold text-ink">{job.company}</p>
+                <TagList tags={job.stack} className="mt-4 hidden lg:flex" />
+              </div>
+
+              <div className="lg:col-span-10">
+                <h3 className="text-xl font-semibold tracking-[-0.01em] text-ink">{job.role}</h3>
+                <p className="mt-3 max-w-[70ch] leading-relaxed text-ink-2">{job.summary}</p>
+
+                {first && rest.length > 0 ? (
+                  // Two columns keep every list at 40ch or more; the longest block gets its own.
+                  <div className="mt-8 grid gap-8 xl:grid-cols-2">
+                    <HighlightBlock block={first} />
+                    <div className="space-y-8">
+                      {rest.map((block, index) => (
+                        <HighlightBlock key={block.name || index} block={block} />
+                      ))}
+                    </div>
+                  </div>
+                ) : (
+                  first && (
+                    <div className="mt-6">
+                      <HighlightBlock block={first} />
+                    </div>
+                  )
+                )}
+
+                <TagList tags={job.stack} className="mt-6 lg:hidden" />
+              </div>
+            </li>
+          )
+        })}
       </ol>
     </Section>
   )
