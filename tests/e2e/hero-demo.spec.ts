@@ -102,6 +102,10 @@ async function expectStory(page: Page, layout: Layout) {
   const readings = part(page, 'monitor-reading')
   await expect(readings).toHaveCount(6)
   for (const reading of await readings.all()) await expectShown(reading)
+  // The antenna's emission arcs wake up once the panel is open.
+  const arcs = part(page, 'antenna-arc')
+  await expect(arcs).toHaveCount(2)
+  for (const arc of await arcs.all()) await expectShown(arc)
   await expectHidden(dashboard)
 
   await advance(9000)

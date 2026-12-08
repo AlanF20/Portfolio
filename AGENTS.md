@@ -8,7 +8,7 @@ Project rules and conventions for the portfolio. Follow these when writing, edit
 - React Compiler enabled (`babel-plugin-react-compiler`) — **do not manually memoize**
 - Tailwind CSS (v4) for styling — see the Styling section
 - GSAP for animations, wired to React through `@gsap/react` (`useGSAP`) — see the Hero demo section
-- `@tabler/icons-react` for interface icons; `@mantine/hooks` for utility hooks (storage, reduced motion, viewport, intervals)
+- `@tabler/icons-react` for interface icons, plus Lucide's `satellite-dish` for the hero demo's antenna; `@mantine/hooks` for utility hooks (storage, reduced motion, viewport, intervals)
 - IBM Plex Sans and IBM Plex Mono, self-hosted with Fontsource (no Google Fonts requests)
 - Oxlint for linting; Playwright + axe for end-to-end smoke and accessibility tests
 
@@ -128,7 +128,7 @@ React Compiler is enabled. **Do not use `useMemo`, `useCallback`, or `React.memo
 - **The look is flat and matte:** solid surfaces, 1 px hairlines, one restrained accent. No gradients, no glow or colored shadows, no blur backgrounds, no box shadows, no tilted or overlapping panels. The accent is reserved for actions, the achievement figures, and the data flowing through the hero demo (its status marker, the captured request, the travelling packets and the result they produce); body text and headings stay in `ink`.
 - **Columns register across sections.** From `lg` up, every section sits on the same 12-column grid (`lg:grid-cols-12` with `gap-x-8`) and uses shared spans: `col-span-3` for ledger rails (achievement figures), `col-span-2` for the experience rail, `col-start-5`/`col-span-8` for section intros, `col-span-4` for thirds (skills, case-study detail), `col-span-6` for halves. Never build a column split from percentages or left padding.
 - Typography: IBM Plex Sans for everything; IBM Plex Mono only inside the hero demo, for technical values, addresses, JSON and status captions, never as a label style. Dates, times and figures use `tabular-nums` in the sans. Headings use `text-wrap: balance`, body copy `text-wrap: pretty`. Display size tops out at 6rem and tracking at -0.04em. No text column narrower than about 40ch.
-- Icons come from Tabler with `stroke={1.75}` at 16–20 px; no emoji or Unicode glyphs as icons. The mock interfaces inside the hero demo scale that down to 10–14 px with `stroke={2}` or more, so the strokes stay visible.
+- Icons come from Tabler with `stroke={1.75}` at 16–20 px; no emoji or Unicode glyphs as icons. The mock interfaces inside the hero demo scale that down to 10–14 px with `stroke={2}` or more, so the strokes stay visible. The antenna in the monitoring panel is the one icon from outside Tabler: Lucide's `satellite-dish`, its paths drawn inline in `UbiquitiInterface.tsx` (ISC) so its two arcs stay separate timeline targets, at 36 px with `strokeWidth={1}` to hold the panel's line weight. Lucide itself is not a dependency.
 - Animation: GSAP only. The hero demo (`NetworkAutomationExperience`) is the one moving piece on the page; section headings rise once when they enter the viewport (`useReveal`), and lists, rows and cards outside that demo never animate. Every timeline is created in an effect that kills it on cleanup, rests when off screen or in a hidden tab, and offers a still alternative under `prefers-reduced-motion`. Never hide content in CSS before an animation starts: GSAP applies the first frame from the effect, before paint.
 - Keep component-scoped styling; avoid global selectors that leak across pages.
 

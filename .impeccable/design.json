@@ -459,7 +459,7 @@
       "Do lay collections out as hairline-ruled ledger rows on the registered 12-column grid, using the shared spans.",
       "Do set headings in IBM Plex Sans semibold with the negative tracking steps (−0.01em to −0.035em as size grows), body at 17 px / 1.65, labels at 14 px medium in sentence case, and cap prose between 46ch and 70ch (never under 40ch).",
       "Do use IBM Plex Mono with tabular figures for values, addresses, JSON and status captions inside the hero demo, and tabular sans figures for periods, clock time and achievement figures.",
-      "Do use the 4 px radius, 1 px hairlines, 44 px / 40 px controls, and Tabler icons at stroke 1.75 between 16 px and 20 px.",
+      "Do use the 4 px radius, 1 px hairlines, 44 px / 40 px controls, and Tabler icons at stroke 1.75 between 16 px and 20 px (the hero demo's antenna, Lucide's `satellite-dish` at 36 px and stroke 1, is the one exception).",
       "Do keep motion to the hero demo and a single heading rise: GSAP timelines created in an effect and killed on cleanup, colour transitions of 200 ms (controls) or 300 ms (the disclosure chevron), resting off screen and in hidden tabs, played once with an explicit replay, with a still alternative under `prefers-reduced-motion`.",
       "Do keep the hero demo labelled as sample data in both languages and described as one group to assistive technology; its figures are illustration, never a claim.",
       "Do keep both languages identical in hierarchy and layout; switching changes words only."

@@ -5,22 +5,29 @@ import type { NetworkAutomationLabels } from '../../data/types'
 
 type SourceLabels = NetworkAutomationLabels['source']
 
-/** A dish on a mast, with the feed lit and three emission arcs that the timeline wakes up. */
+/**
+ * Lucide's `satellite-dish` (ISC), drawn inline so its two emission arcs stay separate targets that
+ * the timeline wakes up. The stroke is thinned to keep the panel's line weight at this size.
+ */
 function Antenna() {
   return (
-    <svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" fill="none" className="shrink-0">
-      <path
-        d="M8 34.5h8M12 34.5v-13M9.8 24.4A13 13 0 0 1 17.6 7.8M12.4 22.6 24.6 14.2"
-        stroke="currentColor"
-        strokeWidth="1.5"
-        strokeLinecap="round"
-        className="text-ink-2"
-      />
-      <circle cx="24.6" cy="14.2" r="1.7" className="fill-accent" />
-      <g stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" className="text-accent-ink">
-        <path data-el="antenna-arc" d="M27.8 10.4A5 5 0 0 1 27.8 18" />
-        <path data-el="antenna-arc" d="M30.4 7.3A9 9 0 0 1 30.4 21.1" />
-        <path data-el="antenna-arc" d="M33 4.2A13 13 0 0 1 33 24.2" />
+    <svg
+      viewBox="0 0 24 24"
+      width="36"
+      height="36"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={1}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      className="shrink-0 text-ink-2"
+    >
+      <path d="M2.824 10.459a8 8 0 0 0 10.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183" />
+      <path d="m9 15 4-4" />
+      <g className="text-accent-ink">
+        <path data-el="antenna-arc" d="M18 12a6 6 0 0 0-6-6" />
+        <path data-el="antenna-arc" d="M22 12A10 10 0 0 0 12 2" />
       </g>
     </svg>
   )

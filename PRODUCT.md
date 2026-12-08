@@ -37,7 +37,7 @@ Full Stack Developer and DevOps Engineer who takes a product from the database a
 - Spanish and English, choice persisted per visitor.
 - "Download CV": no PDF is published yet. The button prints the page's CV layout until a PDF is added; publishing a PDF is an open decision because the CV contains a phone number Alan chose not to show (A7: "No ✓").
 - External links to client projects are an open decision (questionnaire E10 unanswered). The projects section supports optional links; none are set.
-- Stack: Vite 8, React 19 with React Compiler, TypeScript strict, Tailwind CSS v4, GSAP. UI icons from Tabler; hooks from `@mantine/hooks`; fonts self-hosted IBM Plex Sans and IBM Plex Mono.
+- Stack: Vite 8, React 19 with React Compiler, TypeScript strict, Tailwind CSS v4, GSAP. UI icons from Tabler, except the hero demo's antenna, which is Lucide's `satellite-dish` drawn inline; hooks from `@mantine/hooks`; fonts self-hosted IBM Plex Sans and IBM Plex Mono.
 - No analytics (questionnaire default I5).
 - Accessibility: WCAG AA minimum, AAA where it costs nothing (I1); the system's "reduce motion" setting is always respected.
 - Hero demo: plays once when its stage is mostly in view (at once on a desktop, after a short scroll on a phone), for about 13.5 seconds, rests on its closing comparison, offers a replay control, and with reduced motion shows that closing composition as a still, without the control.
@@ -52,6 +52,7 @@ Binding decisions Alan made on 2026-12-01:
 - He dislikes the previous neon cyan look: "no me llaman la atención los colores glow, siento que se caricaturiza mucho". He wants formal, easily legible, elegant, clean, flat matte colors.
 - On 2026-12-08 he asked (by written brief) to turn the hero animation into a case study of his Ultralink Plus work: Playwright opens the Ubiquiti antenna monitoring interface, signs in by itself, intercepts the periodically requested `config` resource, and the parsed data feeds a custom dashboard. The comparison is 10–15 minutes of manual work against seconds; he asked not to call it "90×" unless that figure is defensible, so the site states the two times only.
 - Later on 2026-12-08, reviewing the result, he asked for two changes. A wider demo: "siento el layout de la animacion muy apretado, quiero que respire mas haciendolo un poco mas ancho", so from 1024 px the demo takes an equal half of the hero. And no client name inside the animation: "remueve el nombre de ultralink… de la animacion simplemente, en lo demas si debe estar presente". The demo therefore shows a generic network (caption "Monitoreo de red" / "Network monitoring", address `noc.netops.local`), while Ultralink Plus stays named in achievements, experience and projects, as in the CV.
+- Later on 2026-12-08 he chose Lucide's `satellite-dish` for the antenna icon at the head of the monitoring panel: "me quedo con el satellite dish de lucide". It replaces the hand-drawn dish on a mast; its two emission arcs still wake up when the panel opens.
 - References he sent (craft bar and stylistic cues, not layouts to copy):
   - https://dribbble.com/shots/26620073-Portx-Personal-Portfolio
   - https://dribbble.com/shots/27288946-JH-Editorial-Art-Director-Portfolio-Personal-Website-UI-Design
