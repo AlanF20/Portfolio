@@ -9,7 +9,7 @@ const ENTER_AT = 'top 90%'
 
 /**
  * Section entrances, each played once: only a heading rises a few pixels, and lists and rows never
- * animate, so the one travelling element on the page stays the telemetry marker. Content is visible by default.
+ * animate, so the one moving piece on the page stays the hero demo. Content is visible by default.
  */
 export function useReveal<T extends HTMLElement>() {
   const ref = useRef<T>(null)

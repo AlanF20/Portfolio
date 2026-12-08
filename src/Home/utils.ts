@@ -30,37 +30,3 @@ export function formatPeriodValue(value: string, locale: Locale): string {
   }).format(date)
   return locale === 'es' ? formatted.charAt(0).toUpperCase() + formatted.slice(1) : formatted
 }
-
-export function formatDbm(value: number): string {
-  return `${value} dBm`
-}
-
-export function formatGhz(value: number): string {
-  return `${value.toFixed(1)} GHz`
-}
-
-export function formatMbps(value: number): string {
-  return `${value} Mbps`
-}
-
-export function formatMs(value: number): string {
-  return `${value} ms`
-}
-
-export function formatSnr(value: number): string {
-  return `${value} dB`
-}
-
-/** Deterministic bar heights for the throughput chart, derived from the antenna id. */
-export function throughputSamples(antennaId: string, throughput: number, count = 18): number[] {
-  let seed = 0
-  for (const char of antennaId) seed = (seed * 31 + char.charCodeAt(0)) >>> 0
-  const rand = () => {
-    seed = (seed * 1103515245 + 12345) & 0x7fffffff
-    return seed / 0x7fffffff
-  }
-  return Array.from({ length: count }, (_, index) => {
-    const drift = (rand() - 0.5) * 0.3
-    return Math.max(10, Math.round(throughput * (0.5 + drift + (index / count) * 0.18)))
-  })
-}

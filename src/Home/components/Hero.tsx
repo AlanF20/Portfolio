@@ -4,7 +4,7 @@ import { useContent } from '../hooks/useContent'
 import { useLocalTime } from '../hooks/useLocalTime'
 import { useHeroIntro } from '../hooks/useMotion'
 import { BUTTON_PRIMARY_CLASS, BUTTON_SECONDARY_CLASS, CONTAINER_CLASS } from '../utils'
-import { TelemetryPanel } from './TelemetryPanel'
+import { NetworkAutomationExperience } from './NetworkAutomation'
 
 export function Hero() {
   const { profile, ui, locale } = useContent()
@@ -47,7 +47,7 @@ export function Hero() {
           </div>
 
           <div data-intro="follow" className="lg:col-span-6 xl:col-span-5 print:hidden">
-            <TelemetryPanel labels={ui.telemetry} description={ui.hero.demoNote} />
+            <NetworkAutomationExperience labels={ui.networkAutomation} description={ui.hero.demoNote} />
           </div>
         </div>
       </div>

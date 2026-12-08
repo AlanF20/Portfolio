@@ -1,5 +1,5 @@
 import type { Locale } from '../../lib/locale-context'
-import type { TelemetryField } from './telemetry'
+import type { MetricKey, ReadingKey } from './network-automation'
 
 export interface Profile {
   name: string
@@ -75,13 +75,76 @@ export interface EducationItem {
   end: string
 }
 
-export interface TelemetryLabels {
-  device: string
-  dashboard: string
-  /** Visible note that the readings are sample data, not a live device. */
+/** One line of the status strip above the hero animation, e.g. "Playwright · Initializing browser". */
+export interface StageCaption {
+  /** Tool or system doing the action. Hidden on very narrow panels to leave room for `status`. */
+  source: string
+  /** What is happening. */
+  status: string
+}
+
+export interface NetworkAutomationLabels {
+  /** Visible note that every reading and customer row is sample data. */
   sample: string
-  steps: readonly [string, string, string, string]
-  fields: Record<TelemetryField, string>
+  replay: string
+  replayLabel: string
+  /** One status caption per scene, in timeline order. */
+  stages: readonly [StageCaption, StageCaption, StageCaption, StageCaption, StageCaption, StageCaption]
+  /** Browser 1: the Ubiquiti antenna interface. */
+  source: {
+    tab: string
+    loginTitle: string
+    automatedSession: string
+    username: string
+    password: string
+    signIn: string
+    authenticated: string
+    connected: string
+    link: string
+    readings: Record<ReadingKey, string>
+  }
+  inspector: {
+    title: string
+    tool: string
+    intercepted: string
+    payload: string
+    /** Five parsing steps, revealed in order. */
+    steps: readonly [string, string, string, string, string]
+    parsed: string
+  }
+  transfer: {
+    /** Narrow-screen strip that stands in for Browser 1 once its data has left. */
+    source: string
+  }
+  /** Browser 2: the custom monitoring dashboard. */
+  dashboard: {
+    tab: string
+    title: string
+    synced: string
+    metrics: Record<MetricKey, string>
+    columns: {
+      customer: string
+      pop: string
+      /** Combined header of the stacked RX / TX cell. */
+      throughput: string
+      rx: string
+      frequency: string
+      tx: string
+      model: string
+      address: string
+      status: string
+    }
+    online: string
+    degraded: string
+  }
+  comparison: {
+    before: string
+    beforeDetail: string
+    beforeTime: string
+    after: string
+    afterDetail: string
+    afterTime: string
+  }
 }
 
 export interface UiStrings {
@@ -124,7 +187,7 @@ export interface UiStrings {
     contact: { title: string; text: string }
   }
   hero: { demoNote: string }
-  telemetry: TelemetryLabels
+  networkAutomation: NetworkAutomationLabels
   footer: { rights: string }
 }
 
