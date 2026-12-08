@@ -52,8 +52,8 @@ function LoginField({ label, value, spaced }: { label: string; value: string; sp
 /** Scene 1: the sign-in page Playwright fills in by itself. */
 function UbiquitiLogin({ labels }: { labels: SourceLabels }) {
   return (
-    <div data-el="login-view" className="absolute inset-0 flex flex-col bg-surface p-2.5">
-      <div className="mx-auto flex w-full max-w-[220px] flex-1 flex-col justify-center gap-2">
+    <div data-el="login-view" className="absolute inset-0 flex flex-col bg-surface p-3">
+      <div className="mx-auto flex w-full max-w-[232px] flex-1 flex-col justify-center gap-2.5">
         <div className="border-b border-line pb-2">
           <p className="flex items-baseline gap-2">
             <span className="text-[11px] font-semibold leading-4 text-ink">airOS</span>
@@ -87,8 +87,8 @@ function UbiquitiLogin({ labels }: { labels: SourceLabels }) {
 /** Scene 2 onward: the antenna monitoring panel with its link readings. */
 export function UbiquitiMonitor({ labels }: { labels: SourceLabels }) {
   return (
-    <div data-el="monitor-view" className="absolute inset-0 flex flex-col justify-between gap-2 bg-surface p-2.5">
-      <div data-el="monitor-head" className="flex items-center gap-2 border-b border-line pb-2">
+    <div data-el="monitor-view" className="absolute inset-0 flex flex-col justify-between gap-2.5 bg-surface p-3">
+      <div data-el="monitor-head" className="flex items-center gap-2.5 border-b border-line pb-2.5">
         <Antenna />
         <div className="min-w-0">
           <p className="truncate font-mono text-[11px] font-medium leading-[14px] text-ink">{SOURCE_DEVICE.id}</p>
@@ -111,7 +111,7 @@ export function UbiquitiMonitor({ labels }: { labels: SourceLabels }) {
             <div
               key={reading.key}
               data-el="monitor-reading"
-              className="flex items-center justify-between gap-2 border-b border-line py-[5px]"
+              className="flex items-center justify-between gap-2 border-b border-line py-1.5"
             >
               <dt className="text-[10px] leading-[14px] text-ink-2">{labels.readings[reading.key]}</dt>
               <dd className="font-mono text-[11px] font-medium leading-[14px] text-ink tabular-nums">

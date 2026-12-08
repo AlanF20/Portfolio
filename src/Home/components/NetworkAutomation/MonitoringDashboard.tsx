@@ -8,7 +8,7 @@ import { MetricCard } from './MetricCard'
 /** Browser 2's page: the operations dashboard the extracted data feeds. */
 export function MonitoringDashboard({ labels }: { labels: NetworkAutomationLabels['dashboard'] }) {
   return (
-    <div className="flex h-full flex-col gap-1.5 bg-surface p-2">
+    <div className="flex h-full flex-col gap-2 bg-surface p-2.5">
       <div data-el="dash-head" className="flex items-center justify-between gap-2">
         <p className="truncate text-[11px] font-semibold leading-4 text-ink">{labels.title}</p>
         <span className="inline-flex shrink-0 items-center gap-1 rounded-[3px] border border-line-strong bg-tint px-1.5 text-[10px] font-medium leading-4 text-accent-ink">
@@ -17,7 +17,7 @@ export function MonitoringDashboard({ labels }: { labels: NetworkAutomationLabel
         </span>
       </div>
 
-      <div className="grid grid-cols-2 gap-1.5">
+      <div className="grid grid-cols-2 gap-2">
         {DASHBOARD_METRICS.map((metric) => (
           <MetricCard key={metric.key} label={labels.metrics[metric.key]} value={metric.value} />
         ))}

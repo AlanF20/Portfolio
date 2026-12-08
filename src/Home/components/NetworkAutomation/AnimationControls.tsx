@@ -13,7 +13,7 @@ export function AnimationControls({ labels, onReplay }: AnimationControlsProps) 
   const captions = onReplay ? labels.stages : labels.stages.slice(-1)
 
   return (
-    <div className="flex items-center justify-between gap-2 border-b border-line px-3 py-1.5">
+    <div className="flex items-center justify-between gap-3 border-b border-line px-3 py-1.5 sm:px-3.5 sm:py-2">
       <div aria-hidden="true" className="flex min-w-0 flex-1 items-start gap-2">
         <span className="mt-[5px] h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
         {/* Two lines of room on a phone, so the caption keeps the name of who is acting. */}

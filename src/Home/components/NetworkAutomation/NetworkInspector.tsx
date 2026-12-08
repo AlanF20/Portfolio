@@ -9,8 +9,8 @@ interface NetworkInspectorProps {
 }
 
 const REQUEST_ROW =
-  'grid grid-cols-[minmax(0,1fr)_auto_84px] items-center gap-2 rounded-[2px] px-1.5 py-0.5 font-mono text-[10px] leading-4'
-const SECTION = 'border-b border-line px-2 py-2'
+  'grid grid-cols-[minmax(0,1fr)_auto_84px] items-center gap-2 rounded-[2px] px-2 py-0.5 font-mono text-[10px] leading-4'
+const SECTION = 'border-b border-line px-2.5 py-2.5'
 
 /** Scene 3: Playwright's view of the page's HTTP traffic and what the parser makes of `config`. */
 export function NetworkInspector({ labels, className = '' }: NetworkInspectorProps) {
@@ -21,7 +21,7 @@ export function NetworkInspector({ labels, className = '' }: NetworkInspectorPro
       data-el="inspector"
       className={`flex flex-col overflow-hidden rounded-ui border border-line-strong bg-surface ${className}`}
     >
-      <div className="flex h-6 shrink-0 items-center justify-between gap-2 border-b border-line px-2">
+      <div className="flex h-[26px] shrink-0 items-center justify-between gap-2 border-b border-line px-2.5">
         <span className="inline-flex min-w-0 items-center gap-1.5 text-[10px] font-semibold leading-4 text-ink">
           <IconCode size={13} stroke={1.75} aria-hidden="true" className="shrink-0 text-accent-ink" />
           <span className="truncate">{labels.title}</span>
@@ -76,7 +76,7 @@ export function NetworkInspector({ labels, className = '' }: NetworkInspectorPro
         </pre>
       </div>
 
-      <ol className="my-auto grid grid-cols-2 gap-x-2 gap-y-1.5 px-2 py-2">
+      <ol className="my-auto grid grid-cols-2 gap-x-3 gap-y-2 px-2.5 py-2.5">
         {labels.steps.map((step, index) => (
           <li
             key={index}
@@ -91,7 +91,7 @@ export function NetworkInspector({ labels, className = '' }: NetworkInspectorPro
 
       <div
         data-el="parsed-badge"
-        className="flex items-center justify-between gap-2 border-t border-line-strong bg-tint px-2 py-1.5"
+        className="flex items-center justify-between gap-2 border-t border-line-strong bg-tint px-2.5 py-2"
       >
         <span className="inline-flex min-w-0 items-center gap-1.5 font-mono text-[10px] font-medium leading-4 text-accent-ink">
           <IconCircleCheck size={13} stroke={2} aria-hidden="true" className="shrink-0" />

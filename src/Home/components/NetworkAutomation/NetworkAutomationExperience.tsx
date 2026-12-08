@@ -69,7 +69,7 @@ function ExperienceFrame({ labels, description, still, containerRef, viewportRef
       <div
         ref={viewportRef}
         aria-hidden="true"
-        className="relative h-[448px] bg-paper p-2 md:h-[384px]"
+        className="relative h-[488px] bg-paper p-2 md:h-[422px] md:p-2.5"
       >
         <div className="relative h-full w-full">
           <Stage labels={labels} still={still} />
@@ -88,7 +88,7 @@ const RIGHT_SLOT = 'md:left-auto md:right-0 md:w-[60.5%]'
 function Stage({ labels, still }: { labels: NetworkAutomationLabels; still: boolean }) {
   // On narrow screens the dashboard ends up covering Browser 1, so the resting composition there
   // goes without the window, exactly as the animation ends.
-  const sourceWindow = still ? 'hidden md:flex md:w-[36%]' : 'md:w-[48%]'
+  const sourceWindow = still ? 'hidden md:flex md:w-[36%]' : 'md:w-[46%]'
 
   return (
     <>

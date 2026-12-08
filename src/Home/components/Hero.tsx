@@ -15,11 +15,11 @@ export function Hero() {
     <section
       id="inicio"
       ref={ref}
-      className="flex min-h-[calc(100svh-4rem)] flex-col border-b border-line pt-12 sm:pt-16"
+      className="flex min-h-[calc(100svh-4rem)] flex-col border-b border-line pt-12 sm:pt-16 lg:pt-8"
     >
-      <div className={`${CONTAINER_CLASS} my-auto pb-12 sm:pb-14`}>
+      <div className={`${CONTAINER_CLASS} my-auto pb-12 sm:pb-14 lg:pb-8`}>
         <div className="grid items-center gap-x-8 gap-y-12 lg:grid-cols-12">
-          <div className="lg:col-span-6 xl:col-span-7">
+          <div className="lg:col-span-6">
             <h1 className="text-[clamp(3.5rem,9.5vw,6rem)] font-semibold leading-[0.92] tracking-[-0.035em] text-ink">
               {profile.nameLines.map((line) => (
                 <span key={line} className="block overflow-hidden pb-[0.08em]">
@@ -46,7 +46,7 @@ export function Hero() {
             </div>
           </div>
 
-          <div data-intro="follow" className="lg:col-span-6 xl:col-span-5 print:hidden">
+          <div data-intro="follow" className="lg:col-span-6 print:hidden">
             <NetworkAutomationExperience labels={ui.networkAutomation} description={ui.hero.demoNote} />
           </div>
         </div>

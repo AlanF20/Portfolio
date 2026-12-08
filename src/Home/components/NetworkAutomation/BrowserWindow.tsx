@@ -32,7 +32,7 @@ export function BrowserWindow({
     >
       {emphasized && <span aria-hidden="true" className="absolute inset-x-0 top-0 z-10 h-0.5 bg-accent" />}
 
-      <div className="flex h-6 shrink-0 items-center gap-1.5 border-b border-line px-2">
+      <div className="flex h-[26px] shrink-0 items-center gap-2 border-b border-line px-2.5">
         <span aria-hidden="true" className="flex shrink-0 items-center gap-[3px]">
           <span className="h-1 w-1 rounded-full bg-line-strong" />
           <span className="h-1 w-1 rounded-full bg-line-strong" />
@@ -43,8 +43,8 @@ export function BrowserWindow({
         </span>
       </div>
 
-      <div className="relative h-6 shrink-0 border-b border-line px-2 py-[3px]">
-        <div className="flex h-full items-center gap-1 overflow-hidden rounded-[3px] border border-line bg-paper px-1 font-mono text-[10px] leading-none text-ink-2">
+      <div className="relative h-[26px] shrink-0 border-b border-line px-1.5 py-[3px] xl:px-2">
+        <div className="flex h-full items-center gap-1 overflow-hidden rounded-[3px] border border-line bg-paper px-1 font-mono text-[10px] leading-none text-ink-2 xl:gap-1.5 xl:px-1.5">
           <IconLock size={10} stroke={2} aria-hidden="true" className="shrink-0" />
           <span className="grid min-w-0 flex-1">
             <span data-el={`${id}-url`} className="col-start-1 row-start-1 truncate">

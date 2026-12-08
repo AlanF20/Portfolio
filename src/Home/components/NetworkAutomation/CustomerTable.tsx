@@ -10,17 +10,18 @@ interface CustomerTableProps {
 
 /*
  * Eight fields in five cells: the address sits under the customer, the model under the POP and TX
- * under RX. Once the table itself is 392px wide or more, each field gets its own column. The tracks
- * follow the widest sample value of each cell, so nothing is cut in the 248px the dashboard has at
- * 1280px. The frequency is set against the right edge of its track so it never reads as part of
- * the throughput beside it.
+ * under RX. Once the table itself is 420px wide or more, each field gets its own column. The tracks
+ * follow the widest sample value of each cell, so nothing is cut even at 1024px (about 246px wide),
+ * and relax into wider padding and column gaps from 290px up (1280px+, phones at 390px). The
+ * frequency is set against the right edge of its track so it never reads as part of the throughput
+ * beside it.
  */
 const STACKED_COLUMNS =
-  'grid-cols-[minmax(0,66fr)_minmax(0,46fr)_minmax(0,30fr)_minmax(0,27fr)_minmax(0,48fr)] gap-x-[3px]'
+  'grid-cols-[minmax(0,66fr)_minmax(0,46fr)_minmax(0,30fr)_minmax(0,27fr)_minmax(0,48fr)] gap-x-[3px] @min-[290px]:gap-x-2'
 const WIDE_COLUMNS =
-  '@min-[392px]:grid-cols-[minmax(0,60fr)_minmax(0,44fr)_minmax(0,32fr)_minmax(0,24fr)_minmax(0,28fr)_minmax(0,47fr)_minmax(0,66fr)_minmax(0,50fr)] @min-[392px]:gap-x-1.5'
-const WIDE_ONLY = 'hidden @min-[392px]:block'
-const STACKED_ONLY = 'block @min-[392px]:hidden'
+  '@min-[420px]:grid-cols-[minmax(0,64fr)_minmax(0,44fr)_minmax(0,32fr)_minmax(0,24fr)_minmax(0,28fr)_minmax(0,47fr)_minmax(0,66fr)_minmax(0,50fr)] @min-[420px]:gap-x-1.5 @min-[480px]:gap-x-2'
+const WIDE_ONLY = 'hidden @min-[420px]:block'
+const STACKED_ONLY = 'block @min-[420px]:hidden'
 const CELL = 'min-w-0'
 
 export function CustomerTable({ records, labels: text }: CustomerTableProps) {
@@ -30,7 +31,7 @@ export function CustomerTable({ records, labels: text }: CustomerTableProps) {
     <div className="@container min-w-0 flex-1">
       <div className="overflow-hidden rounded-[3px] border border-line bg-paper">
         <div
-          className={`grid border-b border-line px-0.5 py-1 text-[10px] font-medium leading-[14px] text-ink-2 @min-[392px]:py-2 ${STACKED_COLUMNS} ${WIDE_COLUMNS}`}
+          className={`grid border-b border-line px-1 py-1.5 text-[10px] font-medium leading-[14px] text-ink-2 @min-[290px]:px-2 @min-[420px]:px-1.5 @min-[420px]:py-2 @min-[480px]:px-2.5 ${STACKED_COLUMNS} ${WIDE_COLUMNS}`}
         >
           <span className={`truncate ${CELL}`}>{columns.customer}</span>
           <span className={`truncate ${CELL}`}>{columns.pop}</span>
@@ -51,7 +52,7 @@ export function CustomerTable({ records, labels: text }: CustomerTableProps) {
             <div
               key={record.id}
               data-el="dash-row"
-              className={`relative grid border-t border-line px-0.5 py-0.5 @min-[392px]:py-2 ${STACKED_COLUMNS} ${WIDE_COLUMNS} ${
+              className={`relative grid border-t border-line px-1 py-1 @min-[290px]:px-2 @min-[420px]:px-1.5 @min-[420px]:py-2 @min-[480px]:px-2.5 ${STACKED_COLUMNS} ${WIDE_COLUMNS} ${
                 record.fromSource ? 'bg-tint' : ''
               }`}
             >

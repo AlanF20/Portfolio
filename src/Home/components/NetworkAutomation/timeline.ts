@@ -39,11 +39,11 @@ const sceneStart = (layout: ExperienceLayout): Record<Scene, number> => ({
 })
 
 /** Browser 1 opens centered, taking this share of the stage. */
-const OPEN_PERCENT = 48
+const OPEN_PERCENT = 46
 const OPEN_WIDTH = `${OPEN_PERCENT}%`
 const DOCKED_WIDTH = '36%'
 
-/** As a share of its own width: (100 - 48) / 2 % of the stage. */
+/** As a share of its own width: (100 - 46) / 2 % of the stage. */
 const CENTERED_OFFSET = ((100 - OPEN_PERCENT) / 2 / OPEN_PERCENT) * 100
 
 interface NetworkAutomationTimelineOptions {
