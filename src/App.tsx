@@ -1,7 +1,12 @@
 import { Home } from './Home/Home'
+import { LocaleProvider } from './Ui/LocaleProvider'
 
 function App() {
-  return <Home />
+  return (
+    <LocaleProvider>
+      <Home />
+    </LocaleProvider>
+  )
 }
 
 export default App

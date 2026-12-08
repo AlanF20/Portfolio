@@ -4,14 +4,66 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Alan I. Flores — Full Stack Developer & DevOps Engineer. Systems engineer building end-to-end web applications, from databases and REST APIs to offline-first PWAs, with a strong DevOps focus: CI/CD, Linux servers and cloud deployments." />
-    <title>Alan I. Flores — Full Stack Developer & DevOps Engineer</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
+    <title>Alan I. Flores — Ingeniero de Sistemas, Full Stack Developer y DevOps</title>
+    <meta
+      name="description"
+      content="Ingeniero de Sistemas y Desarrollador Full Stack con más de 4 años de experiencia: aplicaciones web de punta a punta, APIs REST, frontends offline-first y pipelines de CI/CD."
     />
+    <meta name="theme-color" content="#151515" />
+    <link rel="canonical" href="https://www.alanify.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.alanify.com/" />
+    <meta property="og:site_name" content="Alan I. Flores" />
+    <meta property="og:title" content="Alan I. Flores — Ingeniero de Sistemas, Full Stack Developer y DevOps" />
+    <meta
+      property="og:description"
+      content="Ingeniero de Sistemas y Desarrollador Full Stack con más de 4 años de experiencia: aplicaciones web de punta a punta, APIs REST, frontends offline-first y pipelines de CI/CD."
+    />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Alan I. Flores",
+        "jobTitle": "Full Stack Developer & DevOps Engineer",
+        "description": "Ingeniero de Sistemas y Desarrollador Full Stack con más de 4 años de experiencia.",
+        "url": "https://www.alanify.com/",
+        "email": "mailto:alj20915@gmail.com",
+        "sameAs": ["https://www.linkedin.com/in/alan-floresc"],
+        "knowsLanguage": ["es", "en"],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Nuevo Laredo",
+          "addressCountry": "MX"
+        }
+      }
+    </script>
+    <script>
+      // Applies the saved theme and language before first paint. Storage keys and
+      // defaults mirror src/lib/theme.ts and src/lib/locale-context.ts.
+      (function () {
+        try {
+          var root = document.documentElement;
+          var read = function (key) {
+            var raw = window.localStorage.getItem(key);
+            if (!raw) return null;
+            try {
+              return JSON.parse(raw);
+            } catch (error) {
+              return raw;
+            }
+          };
+          var theme = read('alanify:theme');
+          if (theme === 'light') root.classList.remove('dark');
+          var locale = read('alanify:locale');
+          if (locale === 'en') root.lang = 'en';
+        } catch (error) {
+          /* storage unavailable: keep the defaults */
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
