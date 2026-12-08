@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-02T16:03:00Z",
+  "generatedAt": "2026-12-08T21:40:00Z",
   "title": "Design System: Alan I. Flores — Portfolio",
   "extensions": {
     "colorMeta": {
@@ -8,116 +8,317 @@
         "role": "neutral",
         "displayName": "Graphite / Paper",
         "canonical": "#151515",
-        "tonalRamp": ["oklch(15% 0 0)", "oklch(26% 0 0)", "oklch(38% 0 0)", "oklch(49% 0 0)", "oklch(61% 0 0)", "oklch(72% 0 0)", "oklch(84% 0 0)", "oklch(95% 0 0)"]
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
       },
       "surface": {
         "role": "neutral",
         "displayName": "Panel",
         "canonical": "#1d1d1d",
-        "tonalRamp": ["oklch(15% 0 0)", "oklch(26% 0 0)", "oklch(38% 0 0)", "oklch(49% 0 0)", "oklch(61% 0 0)", "oklch(72% 0 0)", "oklch(84% 0 0)", "oklch(95% 0 0)"]
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
       },
       "line": {
         "role": "neutral",
         "displayName": "Hairline",
         "canonical": "#2e2e2e",
-        "tonalRamp": ["oklch(15% 0 0)", "oklch(26% 0 0)", "oklch(38% 0 0)", "oklch(49% 0 0)", "oklch(61% 0 0)", "oklch(72% 0 0)", "oklch(84% 0 0)", "oklch(95% 0 0)"]
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
       },
       "line-strong": {
         "role": "neutral",
         "displayName": "Hairline, Strong",
         "canonical": "#404040",
-        "tonalRamp": ["oklch(15% 0 0)", "oklch(26% 0 0)", "oklch(38% 0 0)", "oklch(49% 0 0)", "oklch(61% 0 0)", "oklch(72% 0 0)", "oklch(84% 0 0)", "oklch(95% 0 0)"]
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
       },
       "ink": {
         "role": "neutral",
         "displayName": "Ink",
         "canonical": "#ededed",
-        "tonalRamp": ["oklch(15% 0 0)", "oklch(26% 0 0)", "oklch(38% 0 0)", "oklch(49% 0 0)", "oklch(61% 0 0)", "oklch(72% 0 0)", "oklch(84% 0 0)", "oklch(95% 0 0)"]
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
       },
       "ink-2": {
         "role": "neutral",
         "displayName": "Second Ink",
         "canonical": "#a3a3a3",
-        "tonalRamp": ["oklch(15% 0 0)", "oklch(26% 0 0)", "oklch(38% 0 0)", "oklch(49% 0 0)", "oklch(61% 0 0)", "oklch(72% 0 0)", "oklch(84% 0 0)", "oklch(95% 0 0)"]
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
       },
       "accent": {
         "role": "primary",
         "displayName": "Steel Blue",
         "canonical": "#3568d4",
-        "tonalRamp": ["oklch(15% 0.02 263)", "oklch(26% 0.1 263)", "oklch(38% 0.17 263)", "oklch(49% 0.175 263)", "oklch(61% 0.175 263)", "oklch(72% 0.14 263)", "oklch(84% 0.08 263)", "oklch(95% 0.02 263)"]
+        "tonalRamp": [
+          "oklch(15% 0.02 263)",
+          "oklch(26% 0.1 263)",
+          "oklch(38% 0.17 263)",
+          "oklch(49% 0.175 263)",
+          "oklch(61% 0.175 263)",
+          "oklch(72% 0.14 263)",
+          "oklch(84% 0.08 263)",
+          "oklch(95% 0.02 263)"
+        ]
       },
       "accent-hover": {
         "role": "primary",
         "displayName": "Steel Blue, Hover",
         "canonical": "#3f70d6",
-        "tonalRamp": ["oklch(15% 0.02 263)", "oklch(26% 0.1 263)", "oklch(38% 0.16 263)", "oklch(49% 0.165 263)", "oklch(61% 0.165 263)", "oklch(72% 0.14 263)", "oklch(84% 0.08 263)", "oklch(95% 0.02 263)"]
+        "tonalRamp": [
+          "oklch(15% 0.02 263)",
+          "oklch(26% 0.1 263)",
+          "oklch(38% 0.16 263)",
+          "oklch(49% 0.165 263)",
+          "oklch(61% 0.165 263)",
+          "oklch(72% 0.14 263)",
+          "oklch(84% 0.08 263)",
+          "oklch(95% 0.02 263)"
+        ]
       },
       "accent-ink": {
         "role": "primary",
         "displayName": "Steel Blue, Text Grade",
         "canonical": "#9dbcf5",
-        "tonalRamp": ["oklch(15% 0.02 262)", "oklch(26% 0.065 262)", "oklch(38% 0.074 262)", "oklch(49% 0.081 262)", "oklch(61% 0.085 262)", "oklch(72% 0.088 262)", "oklch(84% 0.08 262)", "oklch(95% 0.02 262)"]
+        "tonalRamp": [
+          "oklch(15% 0.02 262)",
+          "oklch(26% 0.065 262)",
+          "oklch(38% 0.074 262)",
+          "oklch(49% 0.081 262)",
+          "oklch(61% 0.085 262)",
+          "oklch(72% 0.088 262)",
+          "oklch(84% 0.08 262)",
+          "oklch(95% 0.02 262)"
+        ]
       },
       "on-accent": {
         "role": "primary",
         "displayName": "On Accent",
         "canonical": "#ffffff",
-        "tonalRamp": ["oklch(15% 0 0)", "oklch(26% 0 0)", "oklch(38% 0 0)", "oklch(49% 0 0)", "oklch(61% 0 0)", "oklch(72% 0 0)", "oklch(84% 0 0)", "oklch(95% 0 0)"]
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
       },
       "tint": {
         "role": "primary",
         "displayName": "Tint",
         "canonical": "color-mix(in srgb, #3568d4 8%, #151515)",
-        "tonalRamp": ["oklch(15% 0.017 264)", "oklch(26% 0.017 264)", "oklch(38% 0.016 264)", "oklch(49% 0.016 264)", "oklch(61% 0.014 264)", "oklch(72% 0.013 264)", "oklch(84% 0.011 264)", "oklch(95% 0.009 264)"]
+        "tonalRamp": [
+          "oklch(15% 0.017 264)",
+          "oklch(26% 0.017 264)",
+          "oklch(38% 0.016 264)",
+          "oklch(49% 0.016 264)",
+          "oklch(61% 0.014 264)",
+          "oklch(72% 0.013 264)",
+          "oklch(84% 0.011 264)",
+          "oklch(95% 0.009 264)"
+        ]
       }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "The hero name on two clipped lines; the contact heading uses a 48–60 px step with the same tracking." },
-      "headline": { "displayName": "Headline", "purpose": "Section titles, always in the left rail of the section frame." },
-      "figure": { "displayName": "Figure", "purpose": "Achievement figures only; the only coloured type on the page." },
-      "title": { "displayName": "Title", "purpose": "Row titles (achievement, project, education); the experience role title steps to 20 px." },
-      "body": { "displayName": "Body", "purpose": "Every paragraph, summary and list item; prose capped between 46ch and 70ch." },
-      "label": { "displayName": "Label", "purpose": "Navigation links, buttons, disclosure toggles, meta lines; sentence case, never uppercased." },
-      "label-small": { "displayName": "Small label", "purpose": "Panel labels, pipeline stages, language segments." },
-      "mono-value": { "displayName": "Mono value", "purpose": "Telemetry readings, device identifiers and the throughput caption; tabular figures." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero name on two clipped lines; the contact heading uses a 48–60 px step with the same tracking."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles, always in the left rail of the section frame."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Achievement figures only; the only coloured type on the page."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Row titles (achievement, project, education); the experience role title steps to 20 px."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Every paragraph, summary and list item; prose capped between 46ch and 70ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Navigation links, buttons, disclosure toggles, meta lines; sentence case, never uppercased."
+      },
+      "label-small": {
+        "displayName": "Small label",
+        "purpose": "The sample-data note beside the hero demo; language segments."
+      },
+      "mono-value": {
+        "displayName": "Mono value",
+        "purpose": "Inside the hero demo, the metric values (12 px) and the comparison's two times (13 px); tabular figures."
+      },
+      "interface-body": {
+        "displayName": "Interface body",
+        "purpose": "The 10 px working size of the mock interfaces inside the hero demo: labels, request lines, JSON, the address bar, table headers, the second line of a stacked table cell, second-ink metadata (IP, model, metric labels) and the packet chips."
+      },
+      "interface-title": {
+        "displayName": "Interface title",
+        "purpose": "The 11 px leading size of the mock interfaces inside the hero demo: window titles, sign-in values and title, the antenna id, link readings, the status caption, customer name/POP/status and the comparison details."
+      }
     },
     "shadows": [],
     "motion": [
-      { "name": "value-in", "value": "320ms cubic-bezier(0.22, 1, 0.36, 1) both; opacity 0 → 1, translateY(4px) → 0", "purpose": "A telemetry readout arriving and a case-study body opening. Disabled under prefers-reduced-motion." },
-      { "name": "control-transition", "value": "transition-colors 200ms", "purpose": "Hover colour changes on buttons, links and navigation." },
-      { "name": "instrument-transition", "value": "transition-colors 300ms", "purpose": "Active telemetry row, value and pipeline stage; the disclosure chevron's 180° turn." },
-      { "name": "bar-scale", "value": "transform 700ms ease-out, transform-origin bottom", "purpose": "Throughput bars re-scaling when a new reading lands." },
-      { "name": "reveal", "value": "GSAP from {opacity: 0, y: 10}, 0.6s power3.out, stagger 0.08s, ScrollTrigger start 'top 90%', once", "purpose": "Section titles and intros rise once when they enter the viewport." },
-      { "name": "hero-intro", "value": "GSAP timeline, ease power4.out: name lines from {yPercent: 70, opacity: 0}, 0.7s, stagger 0.08s; followers from {y: 10, opacity: 0}, 0.4s, stagger 0.06s at 0.25s", "purpose": "The hero's single authored entrance on load." },
-      { "name": "telemetry-cycle", "value": "first departure 0.4s; one reading every 1.3s; travel 1.1s (x 0.65s power1.inOut, y 0.45s power2.inOut from +0.6s, 0.2s fade at each end); display at 4.6s; cycle 6.8s", "purpose": "The marker crossing the gutter between device and dashboard; the only moving element on the page." },
-      { "name": "smooth-scroll", "value": "scroll-behavior: smooth; scroll-padding-top: 5rem; auto under prefers-reduced-motion", "purpose": "Anchor navigation under the fixed bar." }
+      {
+        "name": "value-in",
+        "value": "320ms cubic-bezier(0.22, 1, 0.36, 1) both; opacity 0 → 1, translateY(4px) → 0",
+        "purpose": "A case-study body opening. Disabled under prefers-reduced-motion."
+      },
+      {
+        "name": "control-transition",
+        "value": "transition-colors 200ms",
+        "purpose": "Hover colour changes on buttons, links and navigation."
+      },
+      {
+        "name": "instrument-transition",
+        "value": "transition-transform 300ms",
+        "purpose": "The disclosure chevron's 180° turn."
+      },
+      {
+        "name": "reveal",
+        "value": "GSAP from {opacity: 0, y: 10}, 0.6s power3.out, stagger 0.08s, ScrollTrigger start 'top 90%', once",
+        "purpose": "Section titles and intros rise once when they enter the viewport."
+      },
+      {
+        "name": "hero-intro",
+        "value": "GSAP timeline, ease power4.out: name lines from {yPercent: 70, opacity: 0}, 0.7s, stagger 0.08s; followers from {y: 10, opacity: 0}, 0.4s, stagger 0.06s at 0.25s",
+        "purpose": "The hero's single authored entrance on load."
+      },
+      {
+        "name": "hero-demo-story",
+        "value": "One GSAP master timeline, about 13.5 s, played once: starts at 0.9 s (after the hero entrance lands at 0.83 s). browser-init at 0.9 s; monitoring at 3.15 s (sign-in leaves before the panel arrives); interception at 5.7 s (Browser 1 narrows from 48 % to 36 % over 0.6 s on desktop; leaves before the inspector arrives below 768 px); data-transfer at 9.1 s (packets 0.26 s apart, 0.75 s travel on desktop; Browser 1 returns under a 52 px source strip below 768 px); dashboard at 10.75 s (10.4 s below 768 px, opaque clip-path wipe over Browser 1); comparison at 12.8 s; rests at 13.45 s. Default ease power2.out over 0.3 s.",
+        "purpose": "The hero demo: Playwright signs in to a Ubiquiti interface, intercepts GET /config and feeds a custom dashboard. The only moving element on the page; it starts once 60 % of its stage is in view, rests off screen and in hidden tabs, restarts from the same first frame on replay, opens on its end after a layout change once finished, and renders as a still under prefers-reduced-motion."
+      },
+      {
+        "name": "smooth-scroll",
+        "value": "scroll-behavior: smooth; scroll-padding-top: 5rem; auto under prefers-reduced-motion",
+        "purpose": "Anchor navigation under the fixed bar."
+      }
     ],
     "breakpoints": [
-      { "name": "sm", "value": "640px" },
-      { "name": "md", "value": "768px" },
-      { "name": "lg", "value": "1024px" },
-      { "name": "xl", "value": "1280px" }
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
     ],
     "themes": {
       "default": "dark",
       "note": "Frontmatter colors carry the dark set. Each set redefines the same custom properties: light on :root, dark under .dark on <html>, print under @media print.",
       "dark": {
-        "paper": "#151515", "surface": "#1d1d1d", "line": "#2e2e2e", "line-strong": "#404040",
-        "ink": "#ededed", "ink-2": "#a3a3a3", "accent": "#3568d4", "accent-hover": "#3f70d6",
-        "accent-ink": "#9dbcf5", "on-accent": "#ffffff", "tint": "color-mix(in srgb, #3568d4 8%, #151515)",
-        "bodyLetterSpacing": "0.01em", "colorScheme": "dark", "themeColor": "#151515"
+        "paper": "#151515",
+        "surface": "#1d1d1d",
+        "line": "#2e2e2e",
+        "line-strong": "#404040",
+        "ink": "#ededed",
+        "ink-2": "#a3a3a3",
+        "accent": "#3568d4",
+        "accent-hover": "#3f70d6",
+        "accent-ink": "#9dbcf5",
+        "on-accent": "#ffffff",
+        "tint": "color-mix(in srgb, #3568d4 8%, #151515)",
+        "bodyLetterSpacing": "0.01em",
+        "colorScheme": "dark",
+        "themeColor": "#151515"
       },
       "light": {
-        "paper": "#fafafa", "surface": "#ffffff", "line": "#e2e2e2", "line-strong": "#cfcfcf",
-        "ink": "#1a1a1a", "ink-2": "#5c5c5c", "accent": "#2557c5", "accent-hover": "#1e4fba",
-        "accent-ink": "#1c4db5", "on-accent": "#ffffff", "tint": "color-mix(in srgb, #2557c5 8%, #fafafa)",
-        "bodyLetterSpacing": "normal", "colorScheme": "light", "themeColor": "#fafafa"
+        "paper": "#fafafa",
+        "surface": "#ffffff",
+        "line": "#e2e2e2",
+        "line-strong": "#cfcfcf",
+        "ink": "#1a1a1a",
+        "ink-2": "#5c5c5c",
+        "accent": "#2557c5",
+        "accent-hover": "#1e4fba",
+        "accent-ink": "#1c4db5",
+        "on-accent": "#ffffff",
+        "tint": "color-mix(in srgb, #2557c5 8%, #fafafa)",
+        "bodyLetterSpacing": "normal",
+        "colorScheme": "light",
+        "themeColor": "#fafafa"
       },
       "print": {
-        "paper": "#ffffff", "surface": "#ffffff", "line": "#d9d9d9", "line-strong": "#bdbdbd",
-        "ink": "#000000", "ink-2": "#3d3d3d", "accent": "#1c4db5", "accent-hover": "#1c4db5",
-        "accent-ink": "#1c4db5", "on-accent": "#ffffff", "tint": "color-mix(in srgb, #1c4db5 8%, #ffffff)",
-        "rootFontSize": "11px", "body": "10.5pt / 1.45", "sectionPadding": "16pt", "colorScheme": "light"
+        "paper": "#ffffff",
+        "surface": "#ffffff",
+        "line": "#d9d9d9",
+        "line-strong": "#bdbdbd",
+        "ink": "#000000",
+        "ink-2": "#3d3d3d",
+        "accent": "#1c4db5",
+        "accent-hover": "#1c4db5",
+        "accent-ink": "#1c4db5",
+        "on-accent": "#ffffff",
+        "tint": "color-mix(in srgb, #1c4db5 8%, #ffffff)",
+        "rootFontSize": "11px",
+        "body": "10.5pt / 1.45",
+        "sectionPadding": "16pt",
+        "colorScheme": "light"
       }
     }
   },
@@ -163,12 +364,12 @@
       "css": ".ds-lang{display:flex;align-items:center;height:40px;padding:2px;border:1px solid var(--line-strong,#404040);border-radius:var(--radius-ui,4px)}.ds-lang__opt{height:100%;padding:0 10px;border:0;border-radius:var(--radius-nested,3px);background:transparent;color:var(--ink-2,#a3a3a3);font:500 12px/1.33 var(--font-sans,'IBM Plex Sans Variable','IBM Plex Sans',system-ui,sans-serif);cursor:pointer;transition:background-color .2s,color .2s}.ds-lang__opt:hover{color:var(--ink,#ededed)}.ds-lang__opt.is-selected,.ds-lang__opt.is-selected:hover{background:var(--ink,#ededed);color:var(--paper,#151515)}.ds-lang__opt:focus-visible{outline:2px solid var(--accent-ink,#9dbcf5);outline-offset:3px}"
     },
     {
-      "name": "Telemetry Panel",
+      "name": "Hero Demo",
       "kind": "custom",
       "refersTo": "panel",
-      "description": "The signature instrument and the only boxed object: device readings on the left, dashboard on the right, four pipeline stages below. In the page an 8 px accent marker crosses the gutter every 1.3 s.",
-      "html": "<div class=\"ds-tel\" role=\"img\" aria-label=\"Telemetría de ejemplo: los datos salen de un dispositivo, se procesan, se almacenan y se muestran en un dashboard.\"><div class=\"ds-tel__head\"><p class=\"ds-tel__id\">ANT-042<span class=\"ds-tel__ip\">192.168.1.42</span></p><p class=\"ds-tel__note\">Datos de ejemplo</p></div><div class=\"ds-tel__body\"><div class=\"ds-tel__device\"><p class=\"ds-tel__label\">Dispositivo</p><ul class=\"ds-tel__rows\"><li class=\"ds-tel__row\"><span class=\"ds-tel__k\">Frecuencia</span><span class=\"ds-tel__v\">5.8 GHz</span></li><li class=\"ds-tel__row is-active\"><span class=\"ds-tel__k\">Señal</span><span class=\"ds-tel__v\">-62 dBm</span></li><li class=\"ds-tel__row\"><span class=\"ds-tel__k\">SNR</span><span class=\"ds-tel__v\">29 dB</span></li><li class=\"ds-tel__row\"><span class=\"ds-tel__k\">Descarga</span><span class=\"ds-tel__v\">184 Mbps</span></li><li class=\"ds-tel__row\"><span class=\"ds-tel__k\">Subida</span><span class=\"ds-tel__v\">47 Mbps</span></li><li class=\"ds-tel__row\"><span class=\"ds-tel__k\">Latencia</span><span class=\"ds-tel__v\">11 ms</span></li></ul></div><div class=\"ds-tel__dash\"><div><p class=\"ds-tel__label\">Dashboard</p><dl class=\"ds-tel__dl\"><div class=\"ds-tel__pair\"><dt>Señal</dt><dd><span class=\"ds-tel__val\">-62 dBm</span></dd></div><div class=\"ds-tel__pair\"><dt>Descarga</dt><dd><span class=\"ds-tel__val\">184 Mbps</span></dd></div><div class=\"ds-tel__pair\"><dt>Latencia</dt><dd><span class=\"ds-tel__val\">11 ms</span></dd></div></dl></div><div class=\"ds-tel__chartwrap\"><div class=\"ds-tel__chart\" aria-hidden=\"true\"><span style=\"transform:scaleY(.62)\"></span><span style=\"transform:scaleY(.7)\"></span><span style=\"transform:scaleY(.58)\"></span><span style=\"transform:scaleY(.78)\"></span><span style=\"transform:scaleY(.66)\"></span><span style=\"transform:scaleY(.85)\"></span><span style=\"transform:scaleY(.74)\"></span><span style=\"transform:scaleY(.92)\"></span><span style=\"transform:scaleY(.8)\"></span><span style=\"transform:scaleY(.98)\"></span><span style=\"transform:scaleY(.86)\"></span><span style=\"transform:scaleY(.76)\"></span><span style=\"transform:scaleY(.9)\"></span><span style=\"transform:scaleY(.84)\"></span><span style=\"transform:scaleY(.95)\"></span><span style=\"transform:scaleY(.88)\"></span><span style=\"transform:scaleY(.72)\"></span><span style=\"transform:scaleY(.8)\"></span></div><p class=\"ds-tel__caption\">231 Mbps</p></div></div><span class=\"ds-tel__dot\" aria-hidden=\"true\"></span></div><ol class=\"ds-tel__steps\"><li class=\"is-active\">Extraer</li><li>Procesar</li><li>Almacenar</li><li>Mostrar</li></ol></div>",
-      "css": ".ds-tel{overflow:hidden;max-width:460px;border:1px solid var(--line-strong,#404040);border-radius:var(--radius-ui,4px);background:var(--surface,#1d1d1d);color:var(--ink,#ededed);font-family:var(--font-sans,'IBM Plex Sans Variable','IBM Plex Sans',system-ui,sans-serif)}.ds-tel__head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px;border-bottom:1px solid var(--line,#2e2e2e)}.ds-tel__id{margin:0;font:400 13px/1.43 var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace);color:var(--ink,#ededed)}.ds-tel__ip{margin-left:12px;color:var(--ink-2,#a3a3a3)}.ds-tel__note{margin:0;font-size:12px;font-weight:500;line-height:1.33;color:var(--ink-2,#a3a3a3)}.ds-tel__body{position:relative;display:flex}.ds-tel__device{width:54%;border-right:1px solid var(--line,#2e2e2e)}.ds-tel__label{margin:0;padding:16px 56px 0 20px;font-size:12px;font-weight:500;line-height:1.33;color:var(--ink-2,#a3a3a3)}.ds-tel__rows{margin:8px 0 0;padding:0 0 12px;list-style:none}.ds-tel__row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 56px 6px 20px;font:400 13px/1.43 var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace);white-space:nowrap;transition:background-color .3s}.ds-tel__k{color:var(--ink-2,#a3a3a3)}.ds-tel__v{font-variant-numeric:tabular-nums;color:var(--ink,#ededed);transition:color .3s}.ds-tel__row.is-active{background:var(--tint,color-mix(in srgb,#3568d4 8%,#151515))}.ds-tel__row.is-active .ds-tel__v{font-weight:500;color:var(--accent-ink,#9dbcf5)}.ds-tel__dash{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:16px 20px 16px 56px}.ds-tel__dash .ds-tel__label{padding:0}.ds-tel__dl{margin:8px 0 0;display:grid;gap:6px}.ds-tel__pair{display:flex;align-items:baseline;justify-content:space-between;gap:8px}.ds-tel__pair dt{font-size:13px;line-height:1.33;color:var(--ink-2,#a3a3a3)}.ds-tel__pair dd{margin:0;font:400 14px/1.43 var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace);font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink,#ededed)}.ds-tel__val{display:inline-block;animation:ds-value-in 320ms cubic-bezier(.22,1,.36,1) both}.ds-tel__chartwrap{margin-top:20px}.ds-tel__chart{display:flex;align-items:flex-end;gap:3px;height:56px}.ds-tel__chart span{flex:1;height:100%;transform-origin:bottom;background:color-mix(in srgb,var(--ink-2,#a3a3a3) 50%,transparent);transition:transform .7s ease-out}.ds-tel__caption{margin:8px 0 0;font:400 12px/1.33 var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace);font-variant-numeric:tabular-nums;color:var(--ink-2,#a3a3a3)}.ds-tel__steps{display:grid;grid-template-columns:repeat(4,1fr);margin:0;padding:0;list-style:none;border-top:1px solid var(--line,#2e2e2e)}.ds-tel__steps li{position:relative;padding:12px 20px;font-size:12px;line-height:1.33;color:var(--ink-2,#a3a3a3);transition:color .3s}.ds-tel__steps li.is-active{font-weight:500;color:var(--ink,#ededed)}.ds-tel__steps li.is-active::before{content:\"\";position:absolute;left:0;right:0;top:-1px;height:2px;background:var(--accent,#3568d4)}.ds-tel__dot{position:absolute;left:calc(54% - 2.5rem);top:86px;width:8px;height:8px;border-radius:50%;background:var(--accent,#3568d4)}@keyframes ds-value-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.ds-tel__val{animation:none}}"
+      "description": "The signature instrument and the only boxed object, shown at rest: a status strip, a stage where the Ubiquiti interface Playwright automated (left) and the custom dashboard it feeds (right) sit side by side, and the comparison it rests on. In the page a 13-second story plays once before reaching this frame.",
+      "html": "<div class=\"ds-demo\" role=\"group\" aria-label=\"Automatización con Playwright mostrada con datos de ejemplo: inicia sesión en la interfaz Ubiquiti, intercepta la respuesta de GET /config y alimenta un dashboard propio.\">\n<div class=\"ds-strip\">\n<div class=\"ds-strip__state\"><span class=\"ds-strip__dot\"></span><p class=\"ds-strip__caption\">Automatización · Ultralink Plus</p></div>\n<div class=\"ds-strip__tools\"><span class=\"ds-strip__note\">Datos de ejemplo</span><button type=\"button\" class=\"ds-strip__replay\" aria-label=\"Repetir la demostración\" title=\"Repetir la demostración\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M19.95 11a8 8 0 1 0 -.5 4m.5 5v-5h-5\"/></svg><span>Repetir</span></button></div>\n</div>\n<div class=\"ds-stage\"><div class=\"ds-stage__inner\">\n<div class=\"ds-win ds-win--source\">\n<div class=\"ds-win__tab\"><span class=\"ds-win__dots\"><i></i><i></i><i></i></span><span class=\"ds-win__chip\">airOS</span></div>\n<div class=\"ds-win__bar\"><div class=\"ds-win__field\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6\"/><path d=\"M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0\"/><path d=\"M8 11v-4a4 4 0 1 1 8 0v4\"/></svg><span class=\"ds-win__url\">192.168.1.17/status</span></div></div>\n<div class=\"ds-win__page\">\n<div class=\"ds-mon\">\n<div class=\"ds-mon__head\"><svg width=\"36\" height=\"36\" viewBox=\"0 0 36 36\" fill=\"none\" aria-hidden=\"true\"><path d=\"M8 34.5h8M12 34.5v-13M9.8 24.4A13 13 0 0 1 17.6 7.8M12.4 22.6 24.6 14.2\" stroke=\"var(--ink-2,#a3a3a3)\" stroke-width=\"1.5\" stroke-linecap=\"round\"/><circle cx=\"24.6\" cy=\"14.2\" r=\"1.7\" fill=\"var(--accent,#3568d4)\"/><g stroke=\"var(--accent-ink,#9dbcf5)\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M27.8 10.4A5 5 0 0 1 27.8 18\"/><path d=\"M30.4 7.3A9 9 0 0 1 30.4 21.1\"/><path d=\"M33 4.2A13 13 0 0 1 33 24.2\"/></g></svg><p><span class=\"ds-cut ds-mon__id\">ANT-017</span><span class=\"ds-cut ds-mon__ip\">192.168.1.17</span><span class=\"ds-cut ds-mon__model\">LiteBeam 5AC</span></p></div>\n<div class=\"ds-mon__body\"><span class=\"ds-mon__status\"><svg class=\"ds-ok\" width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0\"/><path d=\"M9 12l2 2l4 -4\"/></svg>Conectado</span><p class=\"ds-mon__label\">Enlace inalámbrico</p><dl class=\"ds-mon__rows\"><div><dt>Frecuencia</dt><dd>5.4 GHz</dd></div><div><dt>Señal</dt><dd>-68 dBm</dd></div><div><dt>SNR</dt><dd>27 dB</dd></div><div><dt>RX</dt><dd>142 Mbps</dd></div><div><dt>TX</dt><dd>39 Mbps</dd></div><div><dt>Latencia</dt><dd>14 ms</dd></div></dl></div>\n<div class=\"ds-mon__foot\"><span class=\"ds-pill\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l5 5l10 -10\"/></svg>GET /config</span></div>\n</div>\n</div>\n</div>\n<span class=\"ds-arrow\"><svg width=\"12\" height=\"12\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l14 0\"/><path d=\"M13 18l6 -6\"/><path d=\"M13 6l6 6\"/></svg></span>\n<div class=\"ds-win ds-win--dash\">\n<div class=\"ds-win__tab\"><span class=\"ds-win__dots\"><i></i><i></i><i></i></span><span class=\"ds-win__chip\">NOC · Clientes</span></div>\n<div class=\"ds-win__bar\"><div class=\"ds-win__field\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-6\"/><path d=\"M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0\"/><path d=\"M8 11v-4a4 4 0 1 1 8 0v4\"/></svg><span class=\"ds-win__url\">noc.ultralink.local/dashboard</span></div></div>\n<div class=\"ds-win__page\">\n<div class=\"ds-dash\">\n<div class=\"ds-dash__head\"><p class=\"ds-dash__title\">Monitoreo de red</p><span class=\"ds-dash__synced\"><svg width=\"10\" height=\"10\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l5 5l10 -10\"/></svg>Sincronizado</span></div>\n<div class=\"ds-dash__metrics\"><div class=\"ds-metric\"><p class=\"ds-metric__label\">Clientes totales</p><p class=\"ds-metric__value\">1,248</p></div><div class=\"ds-metric\"><p class=\"ds-metric__label\">Equipos conectados</p><p class=\"ds-metric__value\">1,530</p></div><div class=\"ds-metric\"><p class=\"ds-metric__label\">Calidad de señal</p><p class=\"ds-metric__value\">-64 dBm</p></div><div class=\"ds-metric\"><p class=\"ds-metric__label\">POPs de red</p><p class=\"ds-metric__value\">14</p></div></div>\n<div class=\"ds-table\">\n<div class=\"ds-grid ds-th\"><span class=\"ds-cut\">Cliente</span><span class=\"ds-cut\">POP</span><span class=\"ds-cut\">RX/TX</span><span class=\"ds-cut ds-right\">MHz</span><span class=\"ds-cut\">Estado</span></div>\n<div class=\"ds-grid ds-row ds-row--source\"><span><span class=\"ds-cut ds-name\">R. Morales</span><span class=\"ds-cut ds-sub\">Reforma 412</span></span><span><span class=\"ds-cut ds-code ds-code--lit\">NLD-01</span><span class=\"ds-cut ds-code--sub\">LBE-5AC</span></span><span><span class=\"ds-cut ds-code\">142M</span><span class=\"ds-cut ds-code--sub\">39M</span></span><span class=\"ds-freq\">5400</span><span class=\"ds-status\"><svg class=\"ds-ok\" width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0\"/><path d=\"M9 12l2 2l4 -4\"/></svg><span class=\"ds-cut\">Activo</span></span></div>\n<div class=\"ds-grid ds-row\"><span><span class=\"ds-cut ds-name\">C. Mendoza</span><span class=\"ds-cut ds-sub\">Hidalgo 218</span></span><span><span class=\"ds-cut ds-code\">NLD-01</span><span class=\"ds-cut ds-code--sub\">PBE-5AC</span></span><span><span class=\"ds-cut ds-code\">184M</span><span class=\"ds-cut ds-code--sub\">47M</span></span><span class=\"ds-freq\">5800</span><span class=\"ds-status\"><svg class=\"ds-ok\" width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0\"/><path d=\"M9 12l2 2l4 -4\"/></svg><span class=\"ds-cut\">Activo</span></span></div>\n<div class=\"ds-grid ds-row\"><span><span class=\"ds-cut ds-name\">L. Ramírez</span><span class=\"ds-cut ds-sub\">Colosio 85</span></span><span><span class=\"ds-cut ds-code\">NLD-02</span><span class=\"ds-cut ds-code--sub\">NS-5AC</span></span><span><span class=\"ds-cut ds-code\">118M</span><span class=\"ds-cut ds-code--sub\">31M</span></span><span class=\"ds-freq\">5400</span><span class=\"ds-status\"><svg class=\"ds-ok\" width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0\"/><path d=\"M9 12l2 2l4 -4\"/></svg><span class=\"ds-cut\">Activo</span></span></div>\n<div class=\"ds-grid ds-row\"><span><span class=\"ds-cut ds-name\">D. Castillo</span><span class=\"ds-cut ds-sub\">Victoria 604</span></span><span><span class=\"ds-cut ds-code\">NLD-03</span><span class=\"ds-cut ds-code--sub\">LBE-5AC</span></span><span><span class=\"ds-cut ds-code\">96M</span><span class=\"ds-cut ds-code--sub\">24M</span></span><span class=\"ds-freq\">5200</span><span class=\"ds-status\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 9v4\"/><path d=\"M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0\"/><path d=\"M12 16h.01\"/></svg><span class=\"ds-cut\">Débil</span></span></div>\n<div class=\"ds-grid ds-row\"><span><span class=\"ds-cut ds-name\">A. Navarro</span><span class=\"ds-cut ds-sub\">Guerrero 119</span></span><span><span class=\"ds-cut ds-code\">NLD-02</span><span class=\"ds-cut ds-code--sub\">PBE-5AC</span></span><span><span class=\"ds-cut ds-code\">210M</span><span class=\"ds-cut ds-code--sub\">56M</span></span><span class=\"ds-freq\">5800</span><span class=\"ds-status\"><svg class=\"ds-ok\" width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0\"/><path d=\"M9 12l2 2l4 -4\"/></svg><span class=\"ds-cut\">Activo</span></span></div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"ds-compare\"><div class=\"ds-side\"><p><span class=\"ds-label\">Antes</span><span class=\"ds-time\">10–15 min</span></p><p><span class=\"ds-detail\">Búsqueda manual</span></p></div><span class=\"ds-compare__arrow\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12l14 0\"/><path d=\"M13 18l6 -6\"/><path d=\"M13 6l6 6\"/></svg></span><div class=\"ds-side ds-side--after\"><p><span class=\"ds-label\">Después</span><span class=\"ds-time\">Segundos</span></p><p><span class=\"ds-detail\">En el dashboard</span></p></div></div>\n</div>",
+      "css": ".ds-demo{overflow:hidden;width:461px;border:1px solid var(--line-strong,#404040);border-radius:var(--radius-ui,4px);background:var(--surface,#1d1d1d);color:var(--ink,#ededed);font-family:var(--font-sans,'IBM Plex Sans Variable','IBM Plex Sans',system-ui,sans-serif);font-size:11px;line-height:16px;font-variant-numeric:tabular-nums}\n.ds-demo :where(p,dl,dd,dt){margin:0;padding:0}\n.ds-demo svg{flex:none;display:block}\n.ds-strip{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px;border-bottom:1px solid var(--line,#2e2e2e)}\n.ds-strip__state{display:flex;flex:1;min-width:0;align-items:center;gap:8px}\n.ds-strip__dot{flex:none;width:6px;height:6px;border-radius:50%;background:var(--accent,#3568d4)}\n.ds-strip__caption{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font:400 11px/16px var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,monospace);color:var(--ink,#ededed)}\n.ds-strip__tools{display:flex;flex:none;align-items:center;gap:10px}\n.ds-strip__note{font-size:12px;font-weight:500;line-height:16px;color:var(--ink-2,#a3a3a3)}\n.ds-strip__replay{display:inline-flex;align-items:center;justify-content:center;gap:4px;height:32px;padding:0 8px;border:1px solid var(--line-strong,#404040);border-radius:3px;background:var(--paper,#151515);font:500 12px/16px var(--font-sans,'IBM Plex Sans Variable','IBM Plex Sans',system-ui,sans-serif);color:var(--ink-2,#a3a3a3);cursor:pointer;transition:border-color .2s,color .2s}\n.ds-strip__replay:hover{border-color:var(--ink,#ededed);color:var(--ink,#ededed)}\n.ds-strip__replay:focus-visible{outline:2px solid var(--accent-ink,#9dbcf5);outline-offset:3px}\n.ds-stage{position:relative;height:384px;padding:8px;background:var(--paper,#151515)}\n.ds-stage__inner{position:relative;height:100%}\n.ds-win{position:absolute;top:0;bottom:0;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line,#2e2e2e);border-radius:var(--radius-ui,4px);background:var(--surface,#1d1d1d)}\n.ds-win--source{left:0;width:36%}\n.ds-win--dash{right:0;width:60.5%;border-color:var(--line-strong,#404040)}\n.ds-win--dash::before{content:\"\";position:absolute;left:0;right:0;top:0;z-index:1;height:2px;background:var(--accent,#3568d4)}\n.ds-win__tab{display:flex;flex:none;align-items:center;gap:6px;height:24px;padding:0 8px;border-bottom:1px solid var(--line,#2e2e2e)}\n.ds-win__dots{display:flex;flex:none;align-items:center;gap:3px}\n.ds-win__dots i{display:block;width:4px;height:4px;border-radius:50%;background:var(--line-strong,#404040)}\n.ds-win__chip{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;padding:0 6px;border:1px solid var(--line,#2e2e2e);border-radius:3px;background:var(--paper,#151515);font-size:10px;font-weight:500;line-height:16px;color:var(--ink,#ededed)}\n.ds-win__bar{position:relative;flex:none;height:24px;padding:3px 8px;border-bottom:1px solid var(--line,#2e2e2e)}\n.ds-win__field{display:flex;height:100%;align-items:center;gap:4px;overflow:hidden;padding:0 4px;border:1px solid var(--line,#2e2e2e);border-radius:3px;background:var(--paper,#151515);font:400 10px/1 var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,monospace);color:var(--ink-2,#a3a3a3)}\n.ds-win__url{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:var(--ink,#ededed)}\n.ds-win__page{position:relative;flex:1;overflow:hidden}\n.ds-arrow{position:absolute;left:36%;top:50%;z-index:1;display:flex;width:3.5%;height:12px;transform:translateY(-50%);align-items:center;justify-content:center;color:var(--accent-ink,#9dbcf5)}\n.ds-mon{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;gap:8px;padding:10px;background:var(--surface,#1d1d1d)}\n.ds-mon__head{display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:1px solid var(--line,#2e2e2e)}\n.ds-mon__head p{min-width:0}\n.ds-cut{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}\n.ds-mon__id{font:500 11px/14px var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,monospace);color:var(--ink,#ededed)}\n.ds-mon__ip{font:400 10px/14px var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,monospace);color:var(--ink-2,#a3a3a3)}\n.ds-mon__model{font-size:10px;line-height:14px;color:var(--ink-2,#a3a3a3)}\n.ds-mon__body{display:flex;flex:1;flex-direction:column;justify-content:center}\n.ds-mon__status{display:inline-flex;width:fit-content;align-items:center;gap:4px;padding:0 6px;border:1px solid var(--line,#2e2e2e);border-radius:3px;background:var(--paper,#151515);font-size:10px;font-weight:500;line-height:16px;color:var(--ink,#ededed)}\n.ds-ok{color:var(--accent-ink,#9dbcf5)}\n.ds-mon__label{margin-top:10px;font-size:10px;line-height:14px;color:var(--ink-2,#a3a3a3)}\n.ds-mon__rows{margin-top:4px;border-top:1px solid var(--line,#2e2e2e)}\n.ds-mon__rows div{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--line,#2e2e2e)}\n.ds-mon__rows dt{font-size:10px;line-height:14px;color:var(--ink-2,#a3a3a3)}\n.ds-mon__rows dd{font:500 11px/14px var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,monospace);color:var(--ink,#ededed)}\n.ds-mon__foot{display:flex;height:20px;align-items:center}\n.ds-pill{display:inline-flex;align-items:center;gap:4px;padding:0 6px;border:1px solid var(--line-strong,#404040);border-radius:3px;background:var(--tint,color-mix(in srgb,#3568d4 8%,#151515));font:500 10px/16px var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,monospace);color:var(--accent-ink,#9dbcf5)}\n.ds-dash{display:flex;height:100%;flex-direction:column;gap:6px;padding:8px;background:var(--surface,#1d1d1d)}\n.ds-dash__head{display:flex;align-items:center;justify-content:space-between;gap:8px}\n.ds-dash__title{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:11px;font-weight:600;line-height:16px;color:var(--ink,#ededed)}\n.ds-dash__synced{display:inline-flex;flex:none;align-items:center;gap:4px;padding:0 6px;border:1px solid var(--line-strong,#404040);border-radius:3px;background:var(--tint,color-mix(in srgb,#3568d4 8%,#151515));font-size:10px;font-weight:500;line-height:16px;color:var(--accent-ink,#9dbcf5)}\n.ds-dash__metrics{display:grid;grid-template-columns:1fr 1fr;gap:6px}\n.ds-metric{min-width:0;padding:4px 8px;border:1px solid var(--line,#2e2e2e);border-radius:3px;background:var(--paper,#151515)}\n.ds-metric__label{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:10px;font-weight:500;line-height:13px;color:var(--ink-2,#a3a3a3)}\n.ds-metric__value{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;margin-top:1px;font:500 12px/16px var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,monospace);color:var(--ink,#ededed)}\n.ds-table{flex:1;min-width:0;overflow:hidden;border:1px solid var(--line,#2e2e2e);border-radius:3px;background:var(--paper,#151515)}\n.ds-grid{display:grid;grid-template-columns:minmax(0,66fr) minmax(0,46fr) minmax(0,30fr) minmax(0,27fr) minmax(0,48fr);column-gap:3px}\n.ds-th{padding:4px 2px;border-bottom:1px solid var(--line,#2e2e2e);font-size:10px;font-weight:500;line-height:14px;color:var(--ink-2,#a3a3a3)}\n.ds-row{position:relative;padding:2px;border-top:1px solid var(--line,#2e2e2e)}\n.ds-th>span,.ds-row>span{min-width:0}\n.ds-right{text-align:right}\n.ds-freq{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:right;font:400 10px/14px var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,monospace);color:var(--ink-2,#a3a3a3)}\n.ds-name{font-size:11px;font-weight:500;line-height:14px;color:var(--ink,#ededed)}\n.ds-sub{font-size:10px;line-height:13px;color:var(--ink-2,#a3a3a3)}\n.ds-code{font:400 11px/14px var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,monospace);color:var(--ink,#ededed)}\n.ds-code--dim{color:var(--ink-2,#a3a3a3)}\n.ds-code--sub{font:400 10px/13px var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,monospace);color:var(--ink-2,#a3a3a3)}\n.ds-status{display:flex;align-items:center;gap:4px;font-size:11px;font-weight:500;line-height:14px;color:var(--ink,#ededed)}\n.ds-row--source{background:var(--tint,color-mix(in srgb,#3568d4 8%,#151515))}\n.ds-row--source::before{content:\"\";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--accent,#3568d4)}\n.ds-code--lit{font-weight:500;color:var(--accent-ink,#9dbcf5)}\n.ds-compare{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;padding:8px 12px;border-top:1px solid var(--line,#2e2e2e)}\n.ds-side{min-width:0}\n.ds-side p{display:flex;align-items:baseline;gap:8px}\n.ds-side span{white-space:nowrap}\n.ds-label{font-size:10px;font-weight:500;line-height:16px;color:var(--ink-2,#a3a3a3)}\n.ds-time{font:500 13px/16px var(--font-mono,'IBM Plex Mono',ui-monospace,Menlo,monospace);color:var(--ink-2,#a3a3a3)}\n.ds-detail{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:11px;line-height:16px;color:var(--ink-2,#a3a3a3)}\n.ds-compare__arrow{display:flex;flex:none;color:var(--ink-2,#a3a3a3)}\n.ds-side--after{padding-left:10px;border-left:2px solid var(--accent,#3568d4)}\n.ds-side--after .ds-label{color:var(--accent-ink,#9dbcf5)}\n.ds-side--after .ds-time,.ds-side--after .ds-detail{color:var(--ink,#ededed)}"
     },
     {
       "name": "Achievement Ledger Row",
@@ -195,44 +396,80 @@
   ],
   "narrative": {
     "northStar": "The Engineer's Record Sheet",
-    "overview": "This is an engineer's record sheet, not a developer portfolio. The page reads like a precise technical record: flat matte graphite (dark, the default) or matte paper (light), hairline-ruled ledgers, tabular figures, IBM Plex, and one quiet instrument in the first viewport — a telemetry panel that carries readings from a device to a dashboard. The owner asked for a design that is formal, easily legible, elegant and clean, with flat matte colours, and he rejected the earlier neon look because glow \"caricatures\" the work. Density is even and unhurried: generous section padding, prose capped by character measure, and rows that read down one ruled column. Nothing on the page is ornamental — every element is text, a hairline, or geometry drawn in code. No raster image ships.\n\nThe site is bilingual (Spanish and English) and themed, and neither switch may change hierarchy, layout or motion. Dark is the default; light is the same system with its values swapped under the same names. Depth is tonal, never cast: the one raised panel is a single step lighter than the page behind it and fenced by a 1 px hairline. Motion belongs to one place, the telemetry instrument; everything else moves at most once (a heading rising 10 px into place) or not at all.",
+    "overview": "This is an engineer's record sheet, not a developer portfolio. The page reads like a precise technical record: flat matte graphite (dark, the default) or matte paper (light), hairline-ruled ledgers, tabular figures, IBM Plex, and one animated case study in the first viewport — a network automation story that carries a captured device reading into a dashboard. The owner asked for a design that is formal, easily legible, elegant and clean, with flat matte colours, and he rejected the earlier neon look because glow \"caricatures\" the work. Density is even and unhurried: generous section padding, prose capped by character measure, and rows that read down one ruled column. Nothing on the page is ornamental — every element is text, a hairline, or geometry drawn in code. No raster image ships.\n\nThe site is bilingual (Spanish and English) and themed, and neither switch may change hierarchy, layout or motion. Dark is the default; light is the same system with its values swapped under the same names. Depth is tonal, never cast: the one raised panel is a single step lighter than the page behind it and fenced by a 1 px hairline. Motion belongs to one place, the hero demo; everything else moves at most once (a heading rising 10 px into place) or not at all.",
     "keyCharacteristics": [
       "Flat and matte: solid surfaces, 1 px hairlines, no shadows, gradients, glow or blur.",
-      "One steel-blue accent, reserved for actions, the achievement figures and the active telemetry reading.",
+      "One steel-blue accent, reserved for actions, the achievement figures and the data moving through the hero demo.",
       "Hairline-ruled ledgers instead of card grids or tiles of big numbers.",
       "IBM Plex Sans throughout; IBM Plex Mono only for readings and device identifiers.",
       "A registered 12-column grid from 1024 px up; a single stacked column below.",
-      "One moving element: the telemetry instrument, slow and labelled as sample data.",
+      "One moving element: the hero demo, a 13.5-second story that plays once and rests, labelled as sample data.",
       "Bilingual and dual-theme by construction: the same names, two value sets."
     ],
     "rules": [
-      { "name": "The One Accent Rule", "body": "Steel blue appears only as an action, an achievement figure, the active telemetry reading or its marker. Text, headings, rules and icons stay in ink, second ink and hairline; a second accent, a status colour or a decorative tint is off-system.", "section": "colors" },
-      { "name": "The Two Papers Rule", "body": "Every colour is one custom property with two values: light on the root, dark under the `.dark` class on `<html>`. A colour that is not defined for both themes does not exist, and a component never carries a theme variant of its own.", "section": "colors" },
-      { "name": "The One Family Rule", "body": "IBM Plex Sans sets every heading, paragraph, label and button. IBM Plex Mono speaks only for readings and device identifiers inside the instrument — never as a label, a heading or a button style.", "section": "typography" },
-      { "name": "The Tighten as it Grows Rule", "body": "Tracking is only ever negative and only on names and headings: −0.01em (the role title and the name in the bar), −0.02em (section titles), −0.025em (figures), −0.035em (display). Labels and body are untracked, and nothing is uppercased by style.", "section": "typography" },
-      { "name": "The Open Measure Rule", "body": "No text column narrower than about 40ch; long prose is capped with character-based max widths between 46ch and 70ch so line length survives every breakpoint.", "section": "typography" },
-      { "name": "The Registered Columns Rule", "body": "From 1024 px up every section sits on the same 12-column grid with the shared spans above. A column split is never built from percentages or left padding; a new row type takes its spans from 2, 3, 4, 5, 6, 7, 8, 10, 12.", "section": "layout" },
-      { "name": "The Ruled Row Rule", "body": "Collections are ledgers — full-width rows divided by 1 px hairlines — not cards in a grid and not tiles of big numbers. The only boxed object on the page is the telemetry panel.", "section": "layout" },
-      { "name": "The Flat Rule", "body": "Nothing casts a shadow, a gradient or a glow; depth is one tonal step behind a 1 px hairline, and hover never lifts.", "section": "elevation" },
-      { "name": "The Hairline Edge Rule", "body": "Structure between things is drawn with Hairline (1 px); an object's own edge is Hairline, Strong (1 px). No line is thicker than 1 px except the 2 px accent bar over the active pipeline stage and the 2 px focus ring.", "section": "elevation" }
+      {
+        "name": "The One Accent Rule",
+        "body": "Steel blue appears only as an action, an achievement figure, or the data moving through the hero demo. Text, headings, rules and icons stay in ink, second ink and hairline; a second accent, a status colour or a decorative tint is off-system.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Papers Rule",
+        "body": "Every colour is one custom property with two values: light on the root, dark under the `.dark` class on `<html>`. A colour that is not defined for both themes does not exist, and a component never carries a theme variant of its own.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "IBM Plex Sans sets every heading, paragraph, label and button. IBM Plex Mono speaks only inside the hero demo — for values, addresses, JSON and status captions — never as a label, a heading or a button style.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tighten as it Grows Rule",
+        "body": "Tracking is only ever negative and only on names and headings: −0.01em (the role title and the name in the bar), −0.02em (section titles), −0.025em (figures), −0.035em (display). Labels and body are untracked, and nothing is uppercased by style.",
+        "section": "typography"
+      },
+      {
+        "name": "The Open Measure Rule",
+        "body": "No text column narrower than about 40ch; long prose is capped with character-based max widths between 46ch and 70ch so line length survives every breakpoint.",
+        "section": "typography"
+      },
+      {
+        "name": "The Registered Columns Rule",
+        "body": "From 1024 px up every section sits on the same 12-column grid with the shared spans above. A column split is never built from percentages or left padding; a new row type takes its spans from 2, 3, 4, 5, 6, 7, 8, 10, 12.",
+        "section": "layout"
+      },
+      {
+        "name": "The Ruled Row Rule",
+        "body": "Collections are ledgers — full-width rows divided by 1 px hairlines — not cards in a grid and not tiles of big numbers. The only boxed object on the page is the hero demo; the metric cards and the table inside its mock dashboard are content of that illustration, not a layout of the page.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Rule",
+        "body": "Nothing casts a shadow, a gradient or a glow; depth is one tonal step behind a 1 px hairline, and hover never lifts.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Hairline Edge Rule",
+        "body": "Structure between things is drawn with Hairline (1 px); an object's own edge is Hairline, Strong (1 px). No line is thicker than 1 px except the 2 px accent marks inside the hero demo and the 2 px focus ring.",
+        "section": "elevation"
+      }
     ],
     "dos": [
       "Do build with the semantic tokens only — paper, surface, line, line-strong, ink, ink-2, accent, accent-hover, accent-ink, on-accent, tint — and define any new colour on both the root and `.dark` before using it. No hex in a component, no theme variant on an element.",
-      "Do keep steel blue for actions, the achievement figures, the active telemetry reading and its marker; let ink, second ink and hairlines carry everything else.",
+      "Do keep steel blue for actions, the achievement figures and the data moving through the hero demo; let ink, second ink and hairlines carry everything else.",
       "Do lay collections out as hairline-ruled ledger rows on the registered 12-column grid, using the shared spans.",
       "Do set headings in IBM Plex Sans semibold with the negative tracking steps (−0.01em to −0.035em as size grows), body at 17 px / 1.65, labels at 14 px medium in sentence case, and cap prose between 46ch and 70ch (never under 40ch).",
-      "Do use IBM Plex Mono with tabular figures for readings and device identifiers inside the instrument, and tabular sans figures for periods, clock time and achievement figures.",
+      "Do use IBM Plex Mono with tabular figures for values, addresses, JSON and status captions inside the hero demo, and tabular sans figures for periods, clock time and achievement figures.",
       "Do use the 4 px radius, 1 px hairlines, 44 px / 40 px controls, and Tabler icons at stroke 1.75 between 16 px and 20 px.",
-      "Do keep motion to the telemetry instrument and a single heading rise: GSAP timelines created in an effect and killed on cleanup, colour transitions of 200 ms (controls) or 300 ms (instrument), resting off screen and in hidden tabs, with a still alternative under `prefers-reduced-motion`.",
-      "Do keep the telemetry panel labelled as sample data in both languages and described as one image to assistive technology.",
+      "Do keep motion to the hero demo and a single heading rise: GSAP timelines created in an effect and killed on cleanup, colour transitions of 200 ms (controls) or 300 ms (the disclosure chevron), resting off screen and in hidden tabs, played once with an explicit replay, with a still alternative under `prefers-reduced-motion`.",
+      "Do keep the hero demo labelled as sample data in both languages and described as one group to assistive technology; its figures are illustration, never a claim.",
       "Do keep both languages identical in hierarchy and layout; switching changes words only."
     ],
     "donts": [
       "Don't use glow, neon, gradients, coloured shadows, box shadows or blur. The owner rejected the earlier cyan glow because it \"caricatures\" the work.",
-      "Don't tilt or overlap panels, or add any motion to lists, rows, cards, the bar or the footer; don't hide content in CSS before an animation starts.",
+      "Don't tilt or overlap panels, or add any motion to lists, rows, cards, the bar or the footer; the only things that cross are the hero demo's own views as one replaces the next; don't hide content in CSS before an animation starts.",
       "Don't uppercase labels, letter-space them open, or set headings, buttons or labels in mono.",
       "Don't add a second accent, status colours, or tinted fills other than Tint.",
-      "Don't replace ledger rows with card grids or tiles of big numbers.",
+      "Don't replace ledger rows with card grids or tiles of big numbers (the mock dashboard inside the hero demo is an illustration, not a layout).",
       "Don't use emoji or Unicode glyphs as icons, or load a second typeface."
     ]
   }
