@@ -4,7 +4,8 @@ const PORT = 4173
 const baseURL = `http://127.0.0.1:${PORT}`
 
 // Runs in the Chrome installed on the machine, so `playwright install` is never needed.
-const use = { ...devices['Desktop Chrome'], baseURL, channel: 'chrome', trace: 'retain-on-failure' } as const
+// Spanish browser locale: the site detects it and defaults to Spanish, as the specs expect.
+const use = { ...devices['Desktop Chrome'], baseURL, channel: 'chrome', locale: 'es-MX', trace: 'retain-on-failure' } as const
 
 export default defineConfig({
   testDir: './tests',

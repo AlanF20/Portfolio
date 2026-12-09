@@ -13,12 +13,14 @@ export const contentEs: SiteContent = {
     headline: 'Ingeniero de Sistemas, Full Stack Developer y DevOps',
     statement:
       'Más de 4 años construyendo aplicaciones web de punta a punta, desde la base de datos y las APIs REST hasta frontends offline-first, con un enfoque fuerte en DevOps: CI/CD, servidores Linux y despliegues en AWS.',
-    availability: 'Disponible para nuevos proyectos',
+    availability: 'Compatible con remoto · CST',
     location: 'Nuevo Laredo, México',
     timeZone: 'America/Matamoros',
     email: 'alj20915@gmail.com',
     linkedinUrl: 'https://www.linkedin.com/in/alan-floresc',
     linkedinLabel: 'linkedin.com/in/alan-floresc',
+    githubUrl: 'https://github.com/AlanF20',
+    githubLabel: 'github.com/AlanF20',
   },
   ui: {
     nav: {
@@ -50,7 +52,7 @@ export const contentEs: SiteContent = {
       experience: { title: 'Experiencia', now: 'Actualidad' },
       projects: {
         title: 'Proyectos',
-        intro: 'Trabajo para Terameg Networks, Union y Ultralink Plus.',
+        intro: 'Trabajo para Terameg Networks, Union y Ultralink Plus, además de proyectos personales.',
         challenge: 'Reto',
         solution: 'Solución',
         impact: 'Impacto',
@@ -62,7 +64,7 @@ export const contentEs: SiteContent = {
       education: { title: 'Formación académica' },
       contact: {
         title: 'Hablemos',
-        text: 'Estoy disponible para proyectos freelance, roles full stack o DevOps. Escríbeme y responderé a la brevedad.',
+        text: '¿Te interesa trabajo full stack o DevOps, o quieres hablar de un proyecto? Escríbeme y responderé a la brevedad.',
       },
     },
     hero: {
@@ -227,7 +229,7 @@ export const contentEs: SiteContent = {
     {
       id: 'union',
       company: 'Union',
-      role: 'Desarrollador Full Stack (Proyecto)',
+      role: 'Desarrollador Full Stack (Proyecto propio)',
       start: '2025-06',
       end: '2026-06',
       summary:
@@ -339,6 +341,22 @@ export const contentEs: SiteContent = {
         'Plataforma para una academia con más de 120 usuarios activos mensuales, con arquitectura basada en BullMQ para cron jobs y colas de renovaciones y tareas automatizadas.',
       tags: ['BullMQ', 'Cron Jobs', 'Automatización'],
     },
+    {
+      id: 'active-reading',
+      title: 'Active Reading — Extensión de Chrome (proyecto personal)',
+      description:
+        'Extensión de Chrome para lectura de investigación: cada resaltado recibe un rol (título, idea, argumento, evidencia) y un lugar en un contexto con código de color, revisable en un panel lateral con editor Monaco y exportable a Markdown o tarjetas Anki. Funciona en páginas web y PDF, con resaltados que se reanclan al volver y todos los datos guardados localmente.',
+      tags: ['Chrome Manifest V3', 'Vite', 'pdf.js', 'Monaco', 'Vitest', 'Playwright'],
+      url: 'https://github.com/AlanF20/Context',
+      detail: {
+        challenge:
+          'Resaltar todo del mismo color al leer artículos y papers hace que se pierda la razón por la que cada fragmento importaba.',
+        solution:
+          'Clasificar cada resaltado por su significado al capturarlo, archivarlo en un contexto de investigación y revisarlo como Markdown estructurado, con un visor pdf.js integrado para que los PDF reciban el mismo trato.',
+        impact:
+          'Notas y tarjetas Anki generadas desde la lectura real, sin cuentas, servidores ni telemetría: todo vive en el almacenamiento local del navegador.',
+      },
+    },
   ],
   skills: [
     {
@@ -386,7 +404,7 @@ export const contentEs: SiteContent = {
     },
     {
       category: 'Inteligencia artificial',
-      skills: ['Claude Code', 'Gemini Pro'],
+      skills: ['Flujo de desarrollo asistido por IA', 'Claude Code', 'Gemini Pro'],
     },
   ],
   languages: [

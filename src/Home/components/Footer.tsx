@@ -27,6 +27,11 @@ export function Footer() {
             </a>
           </li>
           <li>
+            <a href={profile.githubUrl} target="_blank" rel="noopener noreferrer" className="transition-colors duration-200 hover:text-ink">
+              {profile.githubLabel}
+            </a>
+          </li>
+          <li>
             <a href={`mailto:${profile.email}`} className="transition-colors duration-200 hover:text-ink">
               {profile.email}
             </a>

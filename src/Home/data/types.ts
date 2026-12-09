@@ -14,6 +14,8 @@ export interface Profile {
   email: string
   linkedinUrl: string
   linkedinLabel: string
+  githubUrl: string
+  githubLabel: string
 }
 
 export interface Achievement {
